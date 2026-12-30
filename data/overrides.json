@@ -1,0 +1,739 @@
+{
+ "10.1007/978-981-92-3432-5_30": {
+  "method": "mllm",
+  "training": "supervised"
+ },
+ "10.1007/978-981-92-8110-7_32": {
+  "method": "interactive",
+  "task": "image",
+  "training": "supervised"
+ },
+ "10.1007/978-981-96-0960-4_15": {
+  "method": "alignment",
+  "training": "supervised"
+ },
+ "10.1007/s11042-022-14282-0": {
+  "hide": true
+ },
+ "10.1016/j.imavis.2025.105634": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "10.1016/j.patcog.2025.112378": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "10.1038/s41598-025-07798-6": {
+  "method": "fewshot",
+  "training": "synthetic"
+ },
+ "10.1109/cpnn71220.2026.11706452": {
+  "method": "description",
+  "training": "trainingfree"
+ },
+ "10.1109/cvpr42600.2020.00307": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "10.1109/cvpr42600.2020.00365": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "10.1109/cvpr46437.2021.00086": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "10.1109/cvpr52688.2022.01371": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "10.1109/cvpr52688.2022.02080": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "10.1109/cvpr52729.2023.01443": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "10.1109/cvpr52734.2025.00376": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "10.1109/cvpr54509.2026.02392": {
+  "method": "rerank",
+  "training": "trainingfree"
+ },
+ "10.1109/cvpr54509.2026.02720": {
+  "method": "synthesis",
+  "training": "synthetic"
+ },
+ "10.1109/cvprw53098.2021.00448": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "10.1109/icassp39728.2021.9414436": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "10.1109/icassp49660.2025.10888153": {
+  "method": "alignment",
+  "training": "supervised"
+ },
+ "10.1109/icassp49660.2025.10890642": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "10.1109/icassp55912.2026.11461500": {
+  "method": "alignment",
+  "training": "supervised"
+ },
+ "10.1109/iccv51701.2025.01860": {
+  "method": "alignment",
+  "training": "supervised"
+ },
+ "10.1109/icmew59549.2023.00077": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "10.1109/nics54270.2021.9701539": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "10.1109/tip.2021.3138302": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "10.1109/tip.2024.3359062": {
+  "method": "alignment",
+  "training": "supervised"
+ },
+ "10.1109/tip.2025.3597043": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "10.1109/tip.2026.3703728": {
+  "method": "alignment",
+  "training": "supervised"
+ },
+ "10.1109/tmm.2022.3222624": {
+  "method": "robust",
+  "training": "supervised"
+ },
+ "10.1109/tmm.2024.3369898": {
+  "method": "alignment",
+  "training": "supervised"
+ },
+ "10.1109/tmm.2026.3729119": {
+  "method": "description",
+  "training": "trainingfree"
+ },
+ "10.1109/wacv61041.2025.00578": {
+  "method": "caption",
+  "training": "trainingfree"
+ },
+ "10.1117/12.3118553": {
+  "method": "embedding",
+  "training": "trainingfree"
+ },
+ "10.1145/3469877.3490601": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "10.1145/3584703": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "10.1145/3591106.3592245": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "10.1145/3607827.3616844": {
+  "method": "mllm",
+  "training": "supervised"
+ },
+ "10.1145/3626772.3657740": {
+  "method": "caption",
+  "training": "trainingfree"
+ },
+ "10.1145/3664647.3681649": {
+  "method": "caption",
+  "training": "trainingfree"
+ },
+ "10.1145/3711896.3736982": {
+  "method": "rerank",
+  "training": "trainingfree"
+ },
+ "10.1145/3731715.3733377": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "10.1145/3743093.3770958": {
+  "method": "plugin",
+  "training": "trainingfree"
+ },
+ "10.1145/3799682.3840911": {
+  "method": "rerank",
+  "training": "trainingfree"
+ },
+ "10.1145/3805622.3810768": {
+  "method": "rerank",
+  "training": "trainingfree"
+ },
+ "10.1145/3805622.3810811": {
+  "method": "analysis",
+  "training": "resource"
+ },
+ "10.12677/ecl.2025.14124723": {
+  "method": "analysis",
+  "training": "resource"
+ },
+ "10.1609/aaai.v35i2.16271": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "10.1609/aaai.v37i4.25597": {
+  "method": "fewshot",
+  "training": "synthetic"
+ },
+ "10.1609/aaai.v38i6.28334": {
+  "method": "synthesis",
+  "training": "synthetic"
+ },
+ "10.18653/v1/2022.findings-emnlp.92": {
+  "method": "alignment",
+  "training": "supervised"
+ },
+ "10.18653/v1/2026.findings-acl.1120": {
+  "method": "rerank",
+  "training": "trainingfree"
+ },
+ "10.35940/ijeat.c6559.029320": {
+  "hide": true
+ },
+ "10.4018/ijswis.430437": {
+  "hide": true
+ },
+ "10.47577/technium.v31i.13681": {
+  "hide": true
+ },
+ "10.52202/079017-0647": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "1805.00145": {
+  "pub": {
+   "kind": "proceedings",
+   "name": "Advances in Neural Information Processing Systems",
+   "short": "NeurIPS",
+   "year": 2018
+  }
+ },
+ "1812.07119": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "2006.11149": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "2007.00145": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "2009.01485": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "2104.03015": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "2203.08101": {
+  "method": "alignment",
+  "pub": {
+   "kind": "proceedings",
+   "name": "International Conference on Learning Representations",
+   "short": "ICLR",
+   "year": 2022
+  },
+  "training": "supervised"
+ },
+ "2207.08150": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "2210.15028": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "2302.03084": {
+  "method": "inversion",
+  "training": "zeroshot"
+ },
+ "2303.09429": {
+  "method": "synthesis",
+  "training": "synthetic"
+ },
+ "2303.11916": {
+  "method": "synthesis",
+  "pub": {
+   "kind": "journal",
+   "name": "Transactions on Machine Learning Research",
+   "short": "TMLR",
+   "year": 2024
+  },
+  "training": "synthetic"
+ },
+ "2303.15247": {
+  "method": "inversion",
+  "training": "zeroshot"
+ },
+ "2305.03689": {
+  "hide": true
+ },
+ "2305.09979": {
+  "method": "fewshot",
+  "training": "synthetic"
+ },
+ "2305.16304": {
+  "pub": {
+   "kind": "journal",
+   "name": "Transactions on Machine Learning Research",
+   "short": "TMLR",
+   "year": 2024
+  }
+ },
+ "2306.07272": {
+  "method": "synthesis",
+  "training": "synthetic"
+ },
+ "2308.14746": {
+  "method": "synthesis",
+  "training": "synthetic"
+ },
+ "2309.09531": {
+  "method": "alignment",
+  "training": "supervised"
+ },
+ "2309.16137": {
+  "method": "inversion",
+  "training": "zeroshot"
+ },
+ "2310.05473": {
+  "pub": {
+   "kind": "proceedings",
+   "name": "International Conference on Learning Representations",
+   "short": "ICLR",
+   "year": 2024
+  }
+ },
+ "2310.09291": {
+  "method": "caption",
+  "pub": {
+   "kind": "proceedings",
+   "name": "International Conference on Learning Representations",
+   "short": "ICLR",
+   "year": 2024
+  },
+  "training": "trainingfree"
+ },
+ "2312.01998": {
+  "method": "textonly",
+  "training": "zeroshot"
+ },
+ "2312.08924": {
+  "method": "rerank",
+  "training": "trainingfree"
+ },
+ "2312.12273": {
+  "method": "mllm",
+  "training": "supervised"
+ },
+ "2403.01431": {
+  "method": "inversion",
+  "pub": {
+   "kind": "proceedings",
+   "name": "International Conference on Learning Representations",
+   "short": "ICLR",
+   "year": 2024
+  },
+  "training": "zeroshot"
+ },
+ "2403.16005": {
+  "method": "pretrain",
+  "training": "zeroshot"
+ },
+ "2403.16997": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "2403.19651": {
+  "method": "pretrain",
+  "pub": {
+   "kind": "proceedings",
+   "name": "International Conference on Machine Learning",
+   "short": "ICML",
+   "year": 2024
+  },
+  "training": "zeroshot"
+ },
+ "2404.11317": {
+  "method": "alignment",
+  "training": "supervised"
+ },
+ "2404.15516": {
+  "method": "fewshot",
+  "training": "synthetic"
+ },
+ "2404.15875": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "2405.00571": {
+  "method": "pretrain",
+  "training": "zeroshot"
+ },
+ "2405.02951": {
+  "method": "inversion",
+  "training": "zeroshot"
+ },
+ "2406.04292": {
+  "method": "pretrain",
+  "training": "zeroshot"
+ },
+ "2406.09188": {
+  "method": "pretrain",
+  "training": "zeroshot"
+ },
+ "2406.10079": {
+  "method": "benchmark",
+  "task": "video",
+  "training": "resource"
+ },
+ "2407.05795": {
+  "method": "synthesis",
+  "training": "synthetic"
+ },
+ "2407.06001": {
+  "method": "fewshot",
+  "training": "synthetic"
+ },
+ "2408.09847": {
+  "hide": true
+ },
+ "2409.04918": {
+  "method": "embedding",
+  "training": "trainingfree"
+ },
+ "2410.17393": {
+  "method": "inversion",
+  "training": "zeroshot"
+ },
+ "2410.23736": {
+  "method": "pretrain",
+  "training": "zeroshot"
+ },
+ "2411.16749": {
+  "hide": true
+ },
+ "2412.05756": {
+  "method": "synthesis",
+  "training": "synthetic"
+ },
+ "2412.11077": {
+  "method": "description",
+  "training": "trainingfree"
+ },
+ "2412.11087": {
+  "method": "mllm",
+  "training": "supervised"
+ },
+ "2412.14475": {
+  "method": "synthesis",
+  "training": "synthetic"
+ },
+ "2501.08347": {
+  "method": "pretrain",
+  "training": "zeroshot"
+ },
+ "2502.07215": {
+  "method": "plugin",
+  "training": "trainingfree"
+ },
+ "2503.13385": {
+  "hide": true
+ },
+ "2503.19910": {
+  "method": "mllm",
+  "training": "supervised"
+ },
+ "2503.22884": {
+  "method": "benchmark",
+  "training": "resource"
+ },
+ "2504.00812": {
+  "method": "pretrain",
+  "training": "zeroshot"
+ },
+ "2505.19707": {
+  "method": "mllm",
+  "training": "zeroshot"
+ },
+ "2505.19952": {
+  "method": "synthesis",
+  "training": "synthetic"
+ },
+ "2505.20764": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "2506.05274": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "2507.05631": {
+  "method": "alignment",
+  "training": "supervised"
+ },
+ "2507.12416": {
+  "method": "alignment",
+  "training": "supervised"
+ },
+ "2507.14902": {
+  "method": "mllm",
+  "training": "supervised"
+ },
+ "2508.04424": {
+  "method": "alignment",
+  "training": "supervised"
+ },
+ "2508.11272": {
+  "method": "mllm",
+  "training": "supervised"
+ },
+ "2508.14039": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "2509.14746": {
+  "method": "rerank",
+  "training": "trainingfree"
+ },
+ "2509.26012": {
+  "method": "mllm",
+  "training": "zeroshot"
+ },
+ "2510.08003": {
+  "method": "mllm",
+  "training": "supervised"
+ },
+ "2510.25387": {
+  "code": "https://github.com/billpsomas/icir",
+  "method": "embedding",
+  "training": "trainingfree"
+ },
+ "2511.22253": {
+  "method": "other",
+  "training": "zeroshot"
+ },
+ "2512.01498": {
+  "hide": true
+ },
+ "2512.13511": {
+  "method": "mllm",
+  "training": "zeroshot"
+ },
+ "2512.20781": {
+  "method": "plugin",
+  "training": "trainingfree"
+ },
+ "2601.12193": {
+  "method": "mllm",
+  "training": "zeroshot"
+ },
+ "2601.13797": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "2601.14245": {
+  "method": "rerank",
+  "training": "trainingfree"
+ },
+ "2601.16582": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "2602.08603": {
+  "method": "rerank",
+  "training": "trainingfree"
+ },
+ "2602.13402": {
+  "method": "analysis",
+  "training": "resource"
+ },
+ "2602.22510": {
+  "method": "other",
+  "training": "zeroshot"
+ },
+ "2603.11520": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "2603.16737": {
+  "hide": true
+ },
+ "2603.20190": {
+  "method": "description",
+  "training": "trainingfree"
+ },
+ "2604.05809": {
+  "hide": true
+ },
+ "2604.09114": {
+  "method": "mllm",
+  "training": "supervised"
+ },
+ "2604.10297": {
+  "method": "benchmark",
+  "training": "resource"
+ },
+ "2604.12148": {
+  "method": "mllm",
+  "training": "zeroshot"
+ },
+ "2604.12904": {
+  "method": "benchmark",
+  "training": "resource"
+ },
+ "2605.02892": {
+  "hide": true
+ },
+ "2605.09836": {
+  "method": "interactive",
+  "training": "supervised"
+ },
+ "2605.14787": {
+  "method": "benchmark",
+  "training": "resource"
+ },
+ "2605.21261": {
+  "method": "description",
+  "training": "trainingfree"
+ },
+ "2605.24634": {
+  "method": "interactive",
+  "training": "supervised"
+ },
+ "2606.01097": {
+  "method": "rerank",
+  "training": "trainingfree"
+ },
+ "2606.02321": {
+  "method": "rerank",
+  "training": "trainingfree"
+ },
+ "2606.02450": {
+  "method": "description",
+  "training": "trainingfree"
+ },
+ "2606.18992": {
+  "method": "interactive",
+  "training": "supervised"
+ },
+ "2606.31222": {
+  "method": "description",
+  "training": "trainingfree"
+ },
+ "2607.02284": {
+  "method": "pretrain",
+  "training": "zeroshot"
+ },
+ "2607.12621": {
+  "method": "rerank",
+  "training": "trainingfree"
+ },
+ "2607.27959": {
+  "method": "mllm",
+  "training": "zeroshot"
+ },
+ "2608.05149": {
+  "method": "interactive",
+  "training": "supervised"
+ },
+ "2608.06142": {
+  "hide": true
+ },
+ "2608.18694": {
+  "method": "alignment",
+  "training": "supervised"
+ },
+ "2608.20886": {
+  "method": "rerank",
+  "training": "trainingfree"
+ },
+ "2608.22500": {
+  "method": "fusion",
+  "training": "supervised"
+ },
+ "2608.26632": {
+  "method": "other",
+  "training": "supervised"
+ },
+ "2609.16591": {
+  "hide": true
+ },
+ "2609.24152": {
+  "method": "mllm",
+  "training": "supervised"
+ },
+ "2609.31202": {
+  "method": "pretrain",
+  "training": "zeroshot"
+ },
+ "2609.36946": {
+  "method": "description",
+  "training": "trainingfree"
+ },
+ "2611.36000": {
+  "method": "benchmark",
+  "task": "video",
+  "training": "resource"
+ },
+ "2612.03217": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "2612.03302": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "2612.08640": {
+  "method": "alignment",
+  "training": "supervised"
+ },
+ "2612.22649": {
+  "method": "vlmtune",
+  "training": "supervised"
+ },
+ "2612.38192": {
+  "code": "https://github.com/Pter61/skillcir",
+  "method": "rerank",
+  "training": "trainingfree"
+ },
+ "2612.38339": {
+  "method": "benchmark",
+  "training": "resource"
+ },
+ "2612.41543": {
+  "method": "description",
+  "training": "trainingfree"
+ },
+ "coling25-mllm-i2w": {
+  "method": "inversion",
+  "training": "zeroshot"
+ },
+ "iclr25-fdca": {
+  "method": "alignment",
+  "training": "supervised"
+ }
+}

@@ -1,0 +1,15 @@
+name: Suggest a paper or fix a label
+description: Add a missing paper, or correct where one is filed
+body:
+  - type: input
+    id: link
+    attributes: {label: Link to the paper, description: arXiv, DOI or proceedings page}
+    validations: {required: true}
+  - type: dropdown
+    id: training
+    attributes:
+      label: Training type
+      options: [Supervised, "Weakly, semi- or few-shot supervised", "Zero-shot, with training", Training-free, Benchmarks and surveys, Not sure]
+  - type: textarea
+    id: why
+    attributes: {label: "What should change?"}

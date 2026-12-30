@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Composed Retrieval Index</title>
+<meta name="description" content="Papers on composed image and video retrieval, sorted by how they are trained and by method. Refreshed daily, with open PDFs and BibTeX.">
+<link rel="alternate" type="application/rss+xml" title="New papers" href="feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='20' height='20' fill='%232a62c9'/%3E%3Crect x='12' y='12' width='20' height='20' fill='%23b8327a' fill-opacity='.85'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#list">Skip to the papers</a>
+<header class="top">
+  <h1>Composed Retrieval Index</h1>
+  <p class="lede">Papers on finding an image or video from a reference picture or clip plus a sentence that says what to change. Sorted by how each method is trained, then by how it works.</p>
+  <p class="state" id="state" role="status">Loading papers…</p>
+</header>
+
+<main>
+<section class="map" aria-labelledby="map-h">
+  <h2 id="map-h">Where the work is</h2>
+  <p class="hint">Papers per method and year. Select a number to see those papers.</p>
+  <div class="scroll"><table id="map"></table></div>
+</section>
+
+<section aria-labelledby="list-h">
+  <h2 id="list-h" class="vh">Papers</h2>
+  <form class="bar" id="bar" role="search">
+    <label class="find"><span class="vh">Search papers</span>
+      <input id="q" type="search" placeholder="Search title, author, abstract or venue" autocomplete="off"></label>
+    <label>Task <select id="task"><option value="">Image and video</option><option value="image">Image</option><option value="video">Video</option></select></label>
+    <label>Domain <select id="domain"><option value="">Any</option></select></label>
+    <label>Order <select id="order"><option value="type">By training, then method</option><option value="new">Newest first</option></select></label>
+    <label class="tick"><input id="open" type="checkbox"> Free PDF only</label>
+  </form>
+  <div class="found"><p id="count" role="status"></p><div id="chips"></div>
+    <button type="button" id="clear" hidden>Clear filters</button>
+    <button type="button" id="bibs">Download BibTeX for these papers</button></div>
+  <div id="list"></div>
+</section>
+</main>
+
+<footer>
+  <h2>About this index</h2>
+  <p>A job runs every day, searches arXiv and Crossref for new papers on the topic, and rebuilds this page. Papers new to the index are sorted by keyword rules applied to the title and abstract, so some labels will be wrong until someone checks them.</p>
+  <p>BibTeX follows Google Scholar's layout but is built from arXiv and publisher records, because Google Scholar offers no feed and blocks automated copying. Each paper links to its Scholar page if you want Scholar's own version.</p>
+  <p id="links"></p>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+</body>
+</html>

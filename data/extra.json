@@ -1,0 +1,134 @@
+{
+ "arxiv": [
+  "1812.07119",
+  "1805.00145",
+  "2406.10079",
+  "2311.16515",
+  "2310.09291",
+  "2403.19651",
+  "2408.11305",
+  "1905.12794",
+  "2007.00145",
+  "2006.11149",
+  "2406.04292",
+  "2410.18715",
+  "2009.01485",
+  "2503.10166",
+  "2509.24621",
+  "2404.15790",
+  "2203.08101",
+  "2104.03015"
+ ],
+ "doi": [
+  "10.1109/cvpr52729.2023.01443",
+  "10.1609/aaai.v38i3.28004",
+  "10.1145/3652583.3657611",
+  "10.52202/079017-0647",
+  "10.1109/cvpr52729.2023.00262",
+  "10.1109/iccvw60793.2023.00293",
+  "10.1145/3607827.3616844",
+  "10.1145/3478642",
+  "10.1145/3477495.3532047",
+  "10.1109/cvpr52688.2022.01371",
+  "10.18653/v1/2022.emnlp-main.716",
+  "10.1007/978-3-031-19833-5_37",
+  "10.1109/wacv48630.2021.00118",
+  "10.1609/aaai.v35i2.16271",
+  "10.1145/3404835.3462967",
+  "10.1109/cvpr42600.2020.00307",
+  "10.1145/3394171.3413917",
+  "10.1007/978-3-030-58542-6_9",
+  "10.1609/aaai.v37i4.25597",
+  "10.1109/iccv51070.2023.01040",
+  "10.1609/aaai.v38i3.27956"
+ ],
+ "manual": [
+  {
+   "id": "iclr25-mai",
+   "title": "MAI: A Multi-turn Aggregation-Iteration Model for Composed Image Retrieval",
+   "authors": [
+    "Yanzhe Chen",
+    "Zhiwen Yang",
+    "Jinglin Xu",
+    "Yuxin Peng"
+   ],
+   "date": "2025-04-24",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/2f8b56543953d60f262fb2c4b85c50b3-Abstract-Conference.html",
+   "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/2f8b56543953d60f262fb2c4b85c50b3-Paper-Conference.pdf",
+   "pub": {
+    "name": "International Conference on Learning Representations",
+    "short": "ICLR",
+    "kind": "proceedings",
+    "year": 2025
+   }
+  },
+  {
+   "id": "iclr25-fdca",
+   "title": "Learning Fine-Grained Representations through Textual Token Disentanglement in Composed Video Retrieval",
+   "authors": [
+    "Yue Wu",
+    "Zhaobo Qi",
+    "Yiling Wu",
+    "Junshu Sun",
+    "Yaowei Wang",
+    "Shuhui Wang"
+   ],
+   "date": "2025-04-24",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/2dae7d1ccf1edf76f8ce7c282bdf4730-Abstract-Conference.html",
+   "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/2dae7d1ccf1edf76f8ce7c282bdf4730-Paper-Conference.pdf",
+   "code": "https://may2333.github.io/FineCVR/",
+   "pub": {
+    "name": "International Conference on Learning Representations",
+    "short": "ICLR",
+    "kind": "proceedings",
+    "year": 2025
+   }
+  },
+  {
+   "id": "iclr26-omnicvr",
+   "title": "OmniCVR: A Benchmark for Omni-Composed Video Retrieval with Vision, Audio, and Text",
+   "authors": [
+    "Junyang Ji",
+    "Shengjun Zhang",
+    "Da Li",
+    "Yuxiao Luo",
+    "Yan Wang",
+    "Di Xu",
+    "Biao Yang",
+    "Wei Yuan",
+    "Fan Yang",
+    "Zhihai He",
+    "Wenming Yang"
+   ],
+   "date": "2026-04-23",
+   "url": "https://iclr.cc/virtual/2026/poster/10010075",
+   "pub": {
+    "name": "International Conference on Learning Representations",
+    "short": "ICLR",
+    "kind": "proceedings",
+    "year": 2026
+   }
+  },
+  {
+   "id": "coling25-mllm-i2w",
+   "title": "MLLM-I2W: Harnessing Multimodal Large Language Model for Zero-Shot Composed Image Retrieval",
+   "authors": [
+    "Tong Bao",
+    "Che Liu",
+    "Derong Xu",
+    "Zhi Zheng",
+    "Tong Xu"
+   ],
+   "date": "2025-01-19",
+   "url": "https://aclanthology.org/2025.coling-main.125/",
+   "pdf": "https://aclanthology.org/2025.coling-main.125.pdf",
+   "pub": {
+    "name": "Proceedings of the 31st International Conference on Computational Linguistics",
+    "short": "COLING",
+    "kind": "proceedings",
+    "year": 2025,
+    "pages": "1839-1849"
+   }
+  }
+ ]
+}
