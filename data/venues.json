@@ -1,0 +1,210 @@
+{
+ "AAAI": {
+  "ccf": "A",
+  "icore": "A*"
+ },
+ "ACCV": {
+  "ccf": "C",
+  "icore": "B"
+ },
+ "ACL": {
+  "ccf": "A",
+  "icore": "A*"
+ },
+ "ACM MM": {
+  "ccf": "A",
+  "icore": "A*"
+ },
+ "ACM TOIS": {
+  "ccf": "A"
+ },
+ "ACM TOMM": {
+  "ccf": "B"
+ },
+ "Advanced Data Mining and Applications": {
+  "ccf": "C"
+ },
+ "Applied Intelligence": {
+  "ccf": "C"
+ },
+ "BMVC": {
+  "ccf": "C",
+  "icore": "A"
+ },
+ "CIKM": {
+  "ccf": "B",
+  "icore": "A"
+ },
+ "COLING": {
+  "ccf": "B"
+ },
+ "CVPR": {
+  "ccf": "A",
+  "icore": "A*"
+ },
+ "Computer Vision and Image Understanding": {
+  "ccf": "B"
+ },
+ "EACL": {
+  "icore": "A"
+ },
+ "ECAI": {
+  "ccf": "B",
+  "icore": "A"
+ },
+ "ECCV": {
+  "ccf": "B",
+  "icore": "A*"
+ },
+ "ECIR": {
+  "ccf": "C",
+  "icore": "A"
+ },
+ "EMNLP": {
+  "ccf": "B",
+  "icore": "A*"
+ },
+ "Expert Systems with Applications": {
+  "ccf": "C"
+ },
+ "ICANN": {
+  "ccf": "C"
+ },
+ "ICASSP": {
+  "ccf": "B"
+ },
+ "ICCV": {
+  "ccf": "A",
+  "icore": "A*"
+ },
+ "ICDM": {
+  "ccf": "B",
+  "icore": "A*"
+ },
+ "ICIC": {
+  "ccf": "C"
+ },
+ "ICIP": {
+  "ccf": "C",
+  "icore": "B"
+ },
+ "ICLR": {
+  "ccf": "A",
+  "icore": "A*"
+ },
+ "ICME": {
+  "ccf": "B",
+  "icore": "A"
+ },
+ "ICML": {
+  "ccf": "A",
+  "icore": "A*"
+ },
+ "ICMR": {
+  "ccf": "B",
+  "icore": "B"
+ },
+ "ICONIP": {
+  "ccf": "C",
+  "icore": "B"
+ },
+ "ICPR": {
+  "ccf": "C",
+  "icore": "B"
+ },
+ "IEEE TCSVT": {
+  "ccf": "B"
+ },
+ "IEEE TGRS": {
+  "ccf": "B"
+ },
+ "IEEE TIP": {
+  "ccf": "A"
+ },
+ "IEEE TKDE": {
+  "ccf": "A"
+ },
+ "IEEE TMM": {
+  "ccf": "A"
+ },
+ "IEEE TPAMI": {
+  "ccf": "A"
+ },
+ "IJCAI": {
+  "ccf": "B",
+  "icore": "A*"
+ },
+ "IJCNN": {
+  "ccf": "C",
+  "icore": "B"
+ },
+ "Image and Vision Computing": {
+  "ccf": "C"
+ },
+ "Information Processing & Management": {
+  "ccf": "B"
+ },
+ "International Journal of Computer Vision": {
+  "ccf": "A"
+ },
+ "International Journal of Pattern Recognition and Artificial Intelligence": {
+  "ccf": "C"
+ },
+ "KDD": {
+  "ccf": "A",
+  "icore": "A*"
+ },
+ "Knowledge Science, Engineering and Management": {
+  "ccf": "C"
+ },
+ "Knowledge-Based Systems": {
+  "ccf": "C"
+ },
+ "MM Asia": {
+  "ccf": "C",
+  "icore": "C"
+ },
+ "Multimedia Systems": {
+  "ccf": "C"
+ },
+ "Multimedia Tools and Applications": {
+  "ccf": "C"
+ },
+ "NAACL": {
+  "ccf": "B"
+ },
+ "NeurIPS": {
+  "ccf": "A",
+  "icore": "A*"
+ },
+ "Neural Networks": {
+  "ccf": "B"
+ },
+ "Neurocomputing": {
+  "ccf": "C"
+ },
+ "PacificVis": {
+  "ccf": "C"
+ },
+ "Pattern Recognition": {
+  "ccf": "B"
+ },
+ "SIGIR": {
+  "ccf": "A",
+  "icore": "A*"
+ },
+ "SMC": {
+  "ccf": "C"
+ },
+ "WACV": {
+  "icore": "A"
+ },
+ "WSDM": {
+  "ccf": "B",
+  "icore": "A"
+ },
+ "WWW": {
+  "ccf": "A",
+  "icore": "A*"
+ }
+}

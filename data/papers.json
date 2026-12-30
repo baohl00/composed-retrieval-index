@@ -102,6 +102,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2612.41543",
@@ -132,6 +134,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2612.38339",
@@ -168,6 +172,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "NeurIPS 2026",
+   "venue_name": "Advances in Neural Information Processing Systems",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2612.38192",
@@ -200,6 +209,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2612.34560",
@@ -233,13 +244,17 @@
    "year": 2027,
    "added": "2026-12-30",
    "venue": "WACV 2027",
+   "venue_name": "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision",
+   "rank": {
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2612.22649",
     "pdf": "https://arxiv.org/pdf/2612.22649",
     "scholar": "https://scholar.google.com/scholar?q=%22ALiCE%3A+Asymmetric+Encoders+for+Composed+Image+Retrieval+in+Locked+Spaces%22"
    },
-   "bibtex": "@inproceedings{poirson2027alice,\n  title={ALiCE: Asymmetric Encoders for Composed Image Retrieval in Locked Spaces},\n  author={Poirson, Patrick and Huynh, Chuong and Mahadev, Rohan and Deng, Rui and Xue, David and Wu, Hao-Yu and Kislyuk, Dmitry},\n  booktitle={WACV},\n  year={2027}\n}",
+   "bibtex": "@inproceedings{poirson2027alice,\n  title={ALiCE: Asymmetric Encoders for Composed Image Retrieval in Locked Spaces},\n  author={Poirson, Patrick and Huynh, Chuong and Mahadev, Rohan and Deng, Rui and Xue, David and Wu, Hao-Yu and Kislyuk, Dmitry},\n  booktitle={Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision},\n  year={2027}\n}",
    "checked": true,
    "task": "image",
    "domains": [],
@@ -258,6 +273,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2612.11049",
@@ -286,7 +303,9 @@
    "date": "2026-12-06",
    "year": 2027,
    "added": "2026-12-30",
-   "venue": "Computational Humanities Research 2027 2027",
+   "venue": "Computational Humanities Research 2027",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2612.24609",
@@ -319,13 +338,18 @@
    "year": 2027,
    "added": "2026-12-30",
    "venue": "AAAI 2027",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2612.08640",
     "pdf": "https://arxiv.org/pdf/2612.08640",
     "scholar": "https://scholar.google.com/scholar?q=%22Unbind%2C+Edit%2C+Then+Rebind%3A+On+Adaptive+Editing+for+Composed+Image+Retrieval%22"
    },
-   "bibtex": "@inproceedings{lou2027unbind,\n  title={Unbind, Edit, Then Rebind: On Adaptive Editing for Composed Image Retrieval},\n  author={Lou, Xuhang and Li, Jun and Tang, Haomiao and Xia, Shu-Tao and Wang, Jinpeng},\n  booktitle={AAAI},\n  year={2027}\n}",
+   "bibtex": "@inproceedings{lou2027unbind,\n  title={Unbind, Edit, Then Rebind: On Adaptive Editing for Composed Image Retrieval},\n  author={Lou, Xuhang and Li, Jun and Tang, Haomiao and Xia, Shu-Tao and Wang, Jinpeng},\n  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},\n  year={2027}\n}",
    "checked": true,
    "task": "image",
    "domains": [],
@@ -349,6 +373,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2612.03666",
@@ -377,6 +403,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2612.03302",
@@ -402,6 +430,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ACCV 2026",
+   "venue_name": "Proceedings of the Asian Conference on Computer Vision",
+   "rank": {
+    "ccf": "C",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2612.03217",
@@ -409,7 +442,7 @@
     "code": "https://junyeong825.github.io/PACE",
     "scholar": "https://scholar.google.com/scholar?q=%22Beyond+Single+Sentences%3A+Composed+Image+Retrieval+with+Long-Form+Modification+Texts%22"
    },
-   "bibtex": "@inproceedings{jang2026beyond,\n  title={Beyond Single Sentences: Composed Image Retrieval with Long-Form Modification Texts},\n  author={Jang, Junyeong and Lee, Seongwon},\n  booktitle={ACCV},\n  year={2026}\n}",
+   "bibtex": "@inproceedings{jang2026beyond,\n  title={Beyond Single Sentences: Composed Image Retrieval with Long-Form Modification Texts},\n  author={Jang, Junyeong and Lee, Seongwon},\n  booktitle={Proceedings of the Asian Conference on Computer Vision},\n  year={2026}\n}",
    "checked": true,
    "task": "image",
    "domains": [
@@ -434,6 +467,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2611.36000",
@@ -462,7 +497,12 @@
    "date": "2026-11-26",
    "year": 2026,
    "added": "2026-12-30",
-   "venue": "Neural Information Processing 2026",
+   "venue": "ICONIP 2026",
+   "venue_name": "Neural Information Processing",
+   "rank": {
+    "ccf": "C",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-981-92-8131-2_5",
@@ -486,7 +526,12 @@
    "date": "2026-11-26",
    "year": 2026,
    "added": "2026-12-30",
-   "venue": "Neural Information Processing 2026",
+   "venue": "ICONIP 2026",
+   "venue_name": "Neural Information Processing",
+   "rank": {
+    "ccf": "C",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-981-92-8110-7_32",
@@ -516,6 +561,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2611.32310",
@@ -546,6 +593,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Algorithms 2026",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.3390/a19121027",
@@ -573,6 +622,10 @@
    "year": 2027,
    "added": "2026-12-30",
    "venue": "Information Processing & Management 2027",
+   "venue_name": "",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1016/j.ipm.2026.105308",
@@ -599,6 +652,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Multimedia Tools and Applications 2026",
+   "venue_name": "",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/s11042-026-22000-3",
@@ -625,6 +682,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ACM MM 2026",
+   "venue_name": "Proceedings of the 34th ACM International Conference on Multimedia",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3767308.3835724",
@@ -650,6 +712,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ACM MM 2026",
+   "venue_name": "Proceedings of the 34th ACM International Conference on Multimedia",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3767308.3835711",
@@ -675,6 +742,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ACM MM 2026",
+   "venue_name": "Proceedings of the 34th ACM International Conference on Multimedia",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3767308.3835668",
@@ -704,6 +776,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ACM MM 2026",
+   "venue_name": "Proceedings of the 34th ACM International Conference on Multimedia",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3767308.3835648",
@@ -729,6 +806,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ACM MM 2026",
+   "venue_name": "Proceedings of the 34th ACM International Conference on Multimedia",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3767308.3835207",
@@ -755,6 +837,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2611.05193",
@@ -784,6 +868,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CIKM 2026",
+   "venue_name": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
+   "rank": {
+    "ccf": "B",
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3799682.3840911",
@@ -809,6 +898,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Applied Sciences 2026",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.3390/app162110842",
@@ -837,6 +928,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "AI2ML 2026",
+   "venue_name": "International Conference on Advancement and Innovation: Artificial Intelligence and Machine Learning",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/ai2ml72084.2026.11845010",
@@ -863,6 +956,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CIKM 2026",
+   "venue_name": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
+   "rank": {
+    "ccf": "B",
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2610.27538",
@@ -892,6 +990,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2610.26661",
@@ -918,13 +1018,18 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ACCV 2026",
+   "venue_name": "Proceedings of the Asian Conference on Computer Vision",
+   "rank": {
+    "ccf": "C",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2610.26078",
     "pdf": "https://arxiv.org/pdf/2610.26078",
     "scholar": "https://scholar.google.com/scholar?q=%22DCR-TSF%3A+Dual-Level+Compositional+Reasoning+with+Triadic+Spherical+Fusion+for+Training-Free+Zero-Shot+Composed+Image+Retrieval%22"
    },
-   "bibtex": "@inproceedings{na2026dcr,\n  title={DCR-TSF: Dual-Level Compositional Reasoning with Triadic Spherical Fusion for Training-Free Zero-Shot Composed Image Retrieval},\n  author={Na, Gwang-Ho and Kim, Ho-Joong and Lee, Seong-Whan},\n  booktitle={ACCV},\n  year={2026}\n}",
+   "bibtex": "@inproceedings{na2026dcr,\n  title={DCR-TSF: Dual-Level Compositional Reasoning with Triadic Spherical Fusion for Training-Free Zero-Shot Composed Image Retrieval},\n  author={Na, Gwang-Ho and Kim, Ho-Joong and Lee, Seong-Whan},\n  booktitle={Proceedings of the Asian Conference on Computer Vision},\n  year={2026}\n}",
    "checked": false,
    "task": "image",
    "domains": [],
@@ -943,6 +1048,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2610.05993",
@@ -970,6 +1077,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CBMI 2026",
+   "venue_name": "IEEE International Conference on Content-Based Multimedia Indexing",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cbmi70236.2026.11808329",
@@ -1002,6 +1111,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2609.36946",
@@ -1026,6 +1137,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2609.31202",
@@ -1059,6 +1172,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2609.24152",
@@ -1086,7 +1201,11 @@
    "date": "2026-09-13",
    "year": 2026,
    "added": "2026-12-30",
-   "venue": "Artificial Neural Networks and Machine Learning – ICANN 2026 2026",
+   "venue": "ICANN 2026",
+   "venue_name": "Artificial Neural Networks and Machine Learning – ICANN",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-3-032-38401-0_31",
@@ -1114,6 +1233,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2609.10008",
@@ -1140,6 +1261,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2609.01456",
@@ -1169,6 +1292,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2608.26632",
@@ -1199,6 +1324,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2608.25780",
@@ -1231,6 +1358,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2608.25305",
@@ -1256,6 +1385,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2608.23102",
@@ -1291,6 +1422,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2608.20886",
@@ -1317,6 +1450,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Preprint 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "doi": "https://doi.org/10.21203/rs.3.rs-10014742/v1",
@@ -1348,6 +1483,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Information and Communication Technology 2026",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-981-92-2590-3_18",
@@ -1374,6 +1511,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Pattern Recognition 2026",
+   "venue_name": "",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-3-032-31930-2_45",
@@ -1400,6 +1541,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CPNN 2026",
+   "venue_name": "International Conference on Computer Perception and Neural Networks",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cpnn71220.2026.11706452",
@@ -1429,6 +1572,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2607.27959",
@@ -1454,6 +1599,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Preprint 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "doi": "https://doi.org/10.20944/preprints202607.1663.v1",
@@ -1485,6 +1632,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2607.19115",
@@ -1514,6 +1663,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2607.12621",
@@ -1539,7 +1690,11 @@
    "date": "2026-07-13",
    "year": 2026,
    "added": "2026-12-30",
-   "venue": "Advanced Intelligent Computing Technology and Applications 2026",
+   "venue": "ICIC 2026",
+   "venue_name": "Advanced Intelligent Computing Technology and Applications",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-981-92-3432-5_30",
@@ -1566,6 +1721,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Knowledge Science, Engineering and Management 2026",
+   "venue_name": "",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-981-92-2856-0_41",
@@ -1591,6 +1750,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "SMC 2026",
+   "venue_name": "IEEE International Conference on Systems, Man, and Cybernetics",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2607.04665",
@@ -1623,6 +1786,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ICME 2026",
+   "venue_name": "IEEE International Conference on Multimedia and Expo",
+   "rank": {
+    "ccf": "B",
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/icme66108.2026.11791487",
@@ -1650,6 +1818,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ICCE-Taiwan 2026",
+   "venue_name": "IEEE International Conference on Consumer Electronics - Taiwan",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/icce-taiwan71481.2026.11652581",
@@ -1676,6 +1846,10 @@
    "year": 2027,
    "added": "2026-12-30",
    "venue": "Pattern Recognition 2027",
+   "venue_name": "",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2606.31222",
@@ -1702,6 +1876,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Journal of Artificial Intelligence and Data Science 2026",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.67561/jaids.v2i1.4",
@@ -1731,6 +1907,10 @@
    "year": 2027,
    "added": "2026-12-30",
    "venue": "Expert Systems with Applications 2027",
+   "venue_name": "",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1016/j.eswa.2026.133463",
@@ -1757,6 +1937,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2606.19684",
@@ -1786,6 +1968,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2606.18992",
@@ -1815,6 +1999,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ICMR 2026",
+   "venue_name": "International Conference on Multimedia Retrieval",
+   "rank": {
+    "ccf": "B",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3805622.3810811",
@@ -1841,6 +2030,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ICMR 2026",
+   "venue_name": "International Conference on Multimedia Retrieval",
+   "rank": {
+    "ccf": "B",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3805622.3810768",
@@ -1873,6 +2067,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Expert Systems with Applications 2026",
+   "venue_name": "",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1016/j.eswa.2026.133200",
@@ -1900,6 +2098,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ICMR 2026",
+   "venue_name": "International Conference on Multimedia Retrieval",
+   "rank": {
+    "ccf": "B",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2606.13427",
@@ -1934,6 +2137,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ICMR 2026",
+   "venue_name": "International Conference on Multimedia Retrieval",
+   "rank": {
+    "ccf": "B",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2606.11689",
@@ -1960,7 +2168,9 @@
    "date": "2026-06-09",
    "year": 2026,
    "added": "2026-12-30",
-   "venue": "AIRSA 2026 2026",
+   "venue": "AIRSA 2026",
+   "venue_name": "Second International Conference on Artificial Intelligence and Remote Sensing Applications",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1117/12.3118553",
@@ -1991,6 +2201,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ICMR 2026",
+   "venue_name": "International Conference on Multimedia Retrieval",
+   "rank": {
+    "ccf": "B",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2606.08144",
@@ -2020,6 +2235,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Multimedia Systems 2026",
+   "venue_name": "",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/s00530-026-02394-8",
@@ -2046,6 +2265,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2606.07032",
@@ -2073,6 +2294,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2606.02450",
@@ -2101,13 +2324,15 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CVPR Workshop 2026",
+   "venue_name": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshop",
+   "rank": {},
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2606.02321",
     "pdf": "https://arxiv.org/pdf/2606.02321",
     "scholar": "https://scholar.google.com/scholar?q=%22Training-Free+Composed+Video+Retrieval+via+Visual+Representation-Guided+Video-LLM+Reasoning%22"
    },
-   "bibtex": "@inproceedings{liu2026training,\n  title={Training-Free Composed Video Retrieval via Visual Representation-Guided Video-LLM Reasoning},\n  author={Liu, Yang and Xu, Qianqian and Wen, Peisong and Dai, Siran and Huang, Qingming},\n  booktitle={CVPR Workshop},\n  year={2026}\n}",
+   "bibtex": "@inproceedings{liu2026training,\n  title={Training-Free Composed Video Retrieval via Visual Representation-Guided Video-LLM Reasoning},\n  author={Liu, Yang and Xu, Qianqian and Wen, Peisong and Dai, Siran and Huang, Qingming},\n  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshop},\n  year={2026}\n}",
    "checked": true,
    "task": "video",
    "domains": [],
@@ -2128,6 +2353,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "IJCNN 2026",
+   "venue_name": "International Joint Conference on Neural Networks",
+   "rank": {
+    "ccf": "C",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/ijcnn69854.2026.11729836",
@@ -2153,6 +2383,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CVPR Findings 2026",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition- FINDINGS Track",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cvprf71909.2026.00083",
@@ -2180,6 +2412,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CVPR 2026",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cvpr54509.2026.03160",
@@ -2208,6 +2445,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CVPR 2026",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cvpr54509.2026.02720",
@@ -2236,6 +2478,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CVPR 2026",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cvpr54509.2026.02392",
@@ -2264,6 +2511,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2606.01113",
@@ -2299,6 +2548,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2606.01097",
@@ -2323,6 +2574,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2606.00910",
@@ -2351,6 +2604,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Applied Sciences 2026",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.3390/app16115360",
@@ -2379,6 +2634,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2605.26734",
@@ -2409,6 +2666,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2605.24634",
@@ -2441,6 +2700,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2605.22478",
@@ -2470,6 +2731,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CVPR 2026",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2605.21261",
@@ -2505,6 +2771,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2605.14787",
@@ -2535,6 +2803,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2605.09836",
@@ -2565,6 +2835,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2605.08389",
@@ -2599,6 +2871,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ICLR 2026",
+   "venue_name": "International Conference on Learning Representations",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "page": "https://iclr.cc/virtual/2026/poster/10010075",
@@ -2627,6 +2904,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CVPR 2026",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2604.20358",
@@ -2657,6 +2939,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2604.20318",
@@ -2686,6 +2970,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CVPR 2026",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2604.19386",
@@ -2718,6 +3007,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ICASSP 2026",
+   "venue_name": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/icassp55912.2026.11461500",
@@ -2746,6 +3039,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Pattern Recognition 2026",
+   "venue_name": "",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1016/j.patcog.2026.113724",
@@ -2771,6 +3068,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CVPR 2026",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2604.14710",
@@ -2800,6 +3102,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2604.12904",
@@ -2829,13 +3133,18 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ACL 2026",
+   "venue_name": "Proceedings of the Annual Meeting of the Association for Computational Linguistics",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2604.12148",
     "pdf": "https://arxiv.org/pdf/2604.12148",
     "scholar": "https://scholar.google.com/scholar?q=%22ViLL-E%3A+Video+LLM+Embeddings+for+Retrieval%22"
    },
-   "bibtex": "@inproceedings{gupta2026vill,\n  title={ViLL-E: Video LLM Embeddings for Retrieval},\n  author={Gupta, Rohit and Unnikrishnan, Jayakrishnan and Fei, Fan and Liu, Sheng and Tran, Son and Shah, Mubarak},\n  booktitle={ACL},\n  year={2026}\n}",
+   "bibtex": "@inproceedings{gupta2026vill,\n  title={ViLL-E: Video LLM Embeddings for Retrieval},\n  author={Gupta, Rohit and Unnikrishnan, Jayakrishnan and Fei, Fan and Liu, Sheng and Tran, Son and Shah, Mubarak},\n  booktitle={Proceedings of the Annual Meeting of the Association for Computational Linguistics},\n  year={2026}\n}",
    "checked": true,
    "task": "video",
    "domains": [],
@@ -2855,6 +3164,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2604.10297",
@@ -2885,6 +3196,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CVPR Findings 2026",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition- FINDINGS Track",
+   "rank": {},
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2604.09114",
@@ -2917,6 +3230,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ACM MM 2026",
+   "venue_name": "Proceedings of the 34th ACM International Conference on Multimedia",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2604.05583",
@@ -2950,6 +3268,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CVPR 2026",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2604.05393",
@@ -2982,6 +3305,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Pattern Recognition 2026",
+   "venue_name": "",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1016/j.patcog.2026.113654",
@@ -3013,6 +3340,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ICASSP 2026",
+   "venue_name": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2603.29291",
@@ -3046,6 +3377,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ICASSP 2026",
+   "venue_name": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2603.26341",
@@ -3073,6 +3408,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Applied Soft Computing 2026",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1016/j.asoc.2026.115128",
@@ -3101,6 +3438,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "WWW 2026",
+   "venue_name": "Proceedings of the ACM Web Conference",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2603.17360",
@@ -3132,6 +3474,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "AAAI 2026",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2604.18051",
@@ -3163,6 +3510,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "AAAI 2026",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2604.18037",
@@ -3195,6 +3547,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "AAAI 2026",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2604.17898",
@@ -3223,6 +3580,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "AAAI 2026",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1609/aaai.v40i16.38369",
@@ -3252,6 +3614,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "AAAI 2026",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1609/aaai.v40i11.37907",
@@ -3283,6 +3650,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2603.11520",
@@ -3311,6 +3680,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2603.09108",
@@ -3342,6 +3713,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CVPR 2026",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2603.04598",
@@ -3369,6 +3745,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2603.04037",
@@ -3394,6 +3772,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Sensors 2026",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.3390/s26051621",
@@ -3421,6 +3801,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CVPR 2026",
+   "venue_name": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2603.02098",
@@ -3428,7 +3813,7 @@
     "code": "https://hmchuong.github.io/omniret",
     "scholar": "https://scholar.google.com/scholar?q=%22Efficient+and+High-Fidelity+Omni+Modality+Retrieval%22"
    },
-   "bibtex": "@inproceedings{huynh2026efficient,\n  title={Efficient and High-Fidelity Omni Modality Retrieval},\n  author={Huynh, Chuong and Luong, Manh and Shrivastava, Abhinav},\n  booktitle={CVPR},\n  year={2026}\n}",
+   "bibtex": "@inproceedings{huynh2026efficient,\n  title={Efficient and High-Fidelity Omni Modality Retrieval},\n  author={Huynh, Chuong and Luong, Manh and Shrivastava, Abhinav},\n  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},\n  year={2026}\n}",
    "checked": false,
    "task": "image",
    "domains": [],
@@ -3452,6 +3837,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CVPR 2026",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2602.23029",
@@ -3484,6 +3874,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2602.22510",
@@ -3514,6 +3906,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ACM TOMM 2026",
+   "venue_name": "ACM Transactions on Multimedia Computing, Communications, and Applications",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3796712",
@@ -3542,6 +3938,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "PacificVis 2026",
+   "venue_name": "IEEE 19th Pacific Visualization Conference",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2602.13402",
@@ -3576,6 +3976,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "SIGIR 2026",
+   "venue_name": "Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2602.08411",
@@ -3610,6 +4015,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "WWW 2026",
+   "venue_name": "Proceedings of the ACM Web Conference",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2602.04451",
@@ -3644,6 +4054,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "CVPR 2026",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2602.01639",
@@ -3672,6 +4087,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ICASSP 2026",
+   "venue_name": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2601.22508",
@@ -3699,6 +4118,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2601.16582",
@@ -3725,6 +4146,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "WWW 2026",
+   "venue_name": "Proceedings of the ACM Web Conference",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2601.14245",
@@ -3755,6 +4181,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2601.13797",
@@ -3784,6 +4212,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2601.12193",
@@ -3814,6 +4244,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "AAAI 2026",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2601.11393",
@@ -3843,6 +4278,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ECCV 2026",
+   "venue_name": "European Conference on Computer Vision",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2608.22500",
@@ -3870,6 +4310,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "BMVC 2026",
+   "venue_name": "Proceedings of the British Machine Vision Conference",
+   "rank": {
+    "ccf": "C",
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2608.18694",
@@ -3905,6 +4350,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ECCV 2026",
+   "venue_name": "European Conference on Computer Vision",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2608.05149",
@@ -3936,6 +4386,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ECCV 2026",
+   "venue_name": "European Conference on Computer Vision",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2607.02284",
@@ -3964,6 +4419,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ECCV 2026",
+   "venue_name": "European Conference on Computer Vision",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2607.00374",
@@ -3994,6 +4454,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "IEEE TIP 2026",
+   "venue_name": "IEEE Transactions on Image Processing",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2606.04604",
@@ -4028,6 +4492,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "arXiv 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2605.24442",
@@ -4060,6 +4526,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ACL 2026",
+   "venue_name": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2604.21806",
@@ -4093,6 +4564,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "BMVC 2026",
+   "venue_name": "Proceedings of the British Machine Vision Conference",
+   "rank": {
+    "ccf": "C",
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2603.20190",
@@ -4129,6 +4605,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "EMNLP 2026",
+   "venue_name": "Conference on Empirical Methods in Natural Language Processing",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2602.08603",
@@ -4156,6 +4637,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ECCV 2026",
+   "venue_name": "European Conference on Computer Vision",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2602.00813",
@@ -4190,6 +4676,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ACL 2026",
+   "venue_name": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2601.16125",
@@ -4224,6 +4715,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ACL Findings 2026",
+   "venue_name": "Findings of the Association for Computational Linguistics: ACL",
+   "rank": {},
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2601.03728",
@@ -4254,6 +4747,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "BMVC 2026",
+   "venue_name": "Proceedings of the British Machine Vision Conference",
+   "rank": {
+    "ccf": "C",
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.5244/c.40.54",
@@ -4279,6 +4777,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Preprint 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "doi": "https://doi.org/10.2139/ssrn.7593543",
@@ -4306,6 +4806,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Preprint 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "doi": "https://doi.org/10.2139/ssrn.7364224",
@@ -4336,6 +4838,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Preprint 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "doi": "https://doi.org/10.2139/ssrn.7346911",
@@ -4363,6 +4867,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Preprint 2026",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "doi": "https://doi.org/10.2139/ssrn.7101546",
@@ -4394,6 +4900,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ACL Findings 2026",
+   "venue_name": "Findings of the Association for Computational Linguistics: ACL",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.18653/v1/2026.findings-acl.1120",
@@ -4421,6 +4929,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "EMNLP Findings 2026",
+   "venue_name": "Findings of the Association for Computational Linguistics: EMNLP",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.18653/2026.findings-emnlp.1794",
@@ -4451,6 +4961,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "IEEE TMM 2026",
+   "venue_name": "IEEE Transactions on Multimedia",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tmm.2026.3729119",
@@ -4477,6 +4991,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "IEEE TMM 2026",
+   "venue_name": "IEEE Transactions on Multimedia",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tmm.2026.3702526",
@@ -4505,6 +5023,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "IEEE TMM 2026",
+   "venue_name": "IEEE Transactions on Multimedia",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tmm.2026.3657153",
@@ -4530,6 +5052,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "IEEE TIP 2026",
+   "venue_name": "IEEE Transactions on Image Processing",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tip.2026.3703728",
@@ -4555,6 +5081,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "IEEE TIP 2026",
+   "venue_name": "IEEE Transactions on Image Processing",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tip.2025.3597043",
@@ -4580,6 +5110,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "IEEE TCSVT 2026",
+   "venue_name": "IEEE Transactions on Circuits and Systems for Video Technology",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tcsvt.2026.3723100",
@@ -4611,6 +5145,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Information Fusion 2026",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1016/j.inffus.2026.104514",
@@ -4637,6 +5173,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ECCV 2026",
+   "venue_name": "European Conference on Computer Vision",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-3-032-37023-5_29",
@@ -4661,6 +5202,8 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Data Science and Applications 2026",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-3-032-15410-1_16",
@@ -4687,13 +5230,15 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "AAAI Workshop 2026",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence Workshop",
+   "rank": {},
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2512.20781",
     "pdf": "https://arxiv.org/pdf/2512.20781",
     "scholar": "https://scholar.google.com/scholar?q=%22Soft+Filtering%3A+Guiding+Zero-shot+Composed+Image+Retrieval+with+Prescriptive+and+Proscriptive+Constraints%22"
    },
-   "bibtex": "@inproceedings{jung2026soft,\n  title={Soft Filtering: Guiding Zero-shot Composed Image Retrieval with Prescriptive and Proscriptive Constraints},\n  author={Jung, Youjin and Cho, Seongwoo and Min, Hyun-seok and Choi, Sungchul},\n  booktitle={AAAI Workshop},\n  year={2026}\n}",
+   "bibtex": "@inproceedings{jung2026soft,\n  title={Soft Filtering: Guiding Zero-shot Composed Image Retrieval with Prescriptive and Proscriptive Constraints},\n  author={Jung, Youjin and Cho, Seongwoo and Min, Hyun-seok and Choi, Sungchul},\n  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence Workshop},\n  year={2026}\n}",
    "checked": true,
    "task": "image",
    "domains": [],
@@ -4712,13 +5257,18 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ECCV 2026",
+   "venue_name": "European Conference on Computer Vision",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2512.13511",
     "pdf": "https://arxiv.org/pdf/2512.13511",
     "scholar": "https://scholar.google.com/scholar?q=%22Adapting+MLLMs+for+Nuanced+Video+Retrieval%22"
    },
-   "bibtex": "@inproceedings{bagad2026adapting,\n  title={Adapting MLLMs for Nuanced Video Retrieval},\n  author={Bagad, Piyush and Zisserman, Andrew},\n  booktitle={ECCV},\n  year={2026}\n}",
+   "bibtex": "@inproceedings{bagad2026adapting,\n  title={Adapting MLLMs for Nuanced Video Retrieval},\n  author={Bagad, Piyush and Zisserman, Andrew},\n  booktitle={European Conference on Computer Vision},\n  year={2026}\n}",
    "checked": true,
    "task": "image",
    "domains": [],
@@ -4738,6 +5288,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "MM Asia 2025",
+   "venue_name": "Proceedings of the 7th ACM International Conference on Multimedia in Asia",
+   "rank": {
+    "ccf": "C",
+    "icore": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3743093.3770960",
@@ -4763,6 +5318,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "MM Asia 2025",
+   "venue_name": "Proceedings of the 7th ACM International Conference on Multimedia in Asia",
+   "rank": {
+    "ccf": "C",
+    "icore": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3743093.3770958",
@@ -4792,6 +5352,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2512.01636",
@@ -4817,6 +5379,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "IKT 2025",
+   "venue_name": "16th International Conference on Information and Knowledge Technology",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/ikt69652.2025.11626686",
@@ -4846,6 +5410,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2511.22253",
@@ -4876,6 +5442,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2511.22247",
@@ -4907,6 +5475,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICDM 2025",
+   "venue_name": "IEEE International Conference on Data Mining",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2601.14060",
@@ -4940,6 +5513,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2511.05020",
@@ -4969,6 +5544,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "EdgeCom 2025",
+   "venue_name": "IEEE 11th International Conference on Edge Computing and Scalable Cloud",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/edgecom66327.2025.00035",
@@ -4995,6 +5572,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "2025 International Conference on Fuzzy Theory and Its Applications (iFUZZY) 2025",
+   "venue_name": "International Conference on Fuzzy Theory and Its Applications (iFUZZY)",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/ifuzzy67152.2025.11287855",
@@ -5023,6 +5602,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "International Journal of Pattern Recognition and Artificial Intelligence 2025",
+   "venue_name": "",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1142/s0218001425540217",
@@ -5049,6 +5632,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "Image and Graphics 2025",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-981-95-3393-0_7",
@@ -5077,6 +5662,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ACM MM 2025",
+   "venue_name": "Proceedings of the 33rd ACM International Conference on Multimedia",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2512.02792",
@@ -5104,7 +5694,9 @@
    "date": "2025-10-25",
    "year": 2025,
    "added": "2026-12-30",
-   "venue": "Proceedings of the 7th International Workshop on analySis, Understanding and proMotion of heritAge Contents 2025",
+   "venue": "SUMAC Workshop, ACM MM 2025",
+   "venue_name": "Proceedings of the 7th International Workshop on analySis, Understanding and proMotion of heritAge Contents",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3746273.3760200",
@@ -5131,6 +5723,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICCASIT 2025",
+   "venue_name": "IEEE 7th International Conference on Civil Aviation Safety and Information Technology",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/iccasit66611.2025.11348847",
@@ -5159,6 +5753,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "CBMI 2025",
+   "venue_name": "International Conference on Content-Based Multimedia Indexing",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cbmi66578.2025.11339329",
@@ -5186,6 +5782,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "CBMI 2025",
+   "venue_name": "International Conference on Content-Based Multimedia Indexing",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cbmi66578.2025.11339315",
@@ -5213,6 +5811,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICCV 2025",
+   "venue_name": "IEEE/CVF International Conference on Computer Vision",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/iccv51701.2025.02254",
@@ -5245,6 +5848,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICCV 2025",
+   "venue_name": "IEEE/CVF International Conference on Computer Vision",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/iccv51701.2025.02063",
@@ -5272,6 +5880,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICCV 2025",
+   "venue_name": "IEEE/CVF International Conference on Computer Vision",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/iccv51701.2025.01982",
@@ -5301,6 +5914,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICCV 2025",
+   "venue_name": "IEEE/CVF International Conference on Computer Vision",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/iccv51701.2025.01860",
@@ -5329,6 +5947,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "EMNLP 2026",
+   "venue_name": "Conference on Empirical Methods in Natural Language Processing",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2510.15543",
@@ -5356,6 +5979,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "Multimedia Systems 2025",
+   "venue_name": "",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/s00530-025-02044-5",
@@ -5383,6 +6010,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "Advanced Data Mining and Applications 2025",
+   "venue_name": "",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-981-95-3462-3_29",
@@ -5410,6 +6041,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2510.08003",
@@ -5436,6 +6069,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2509.26330",
@@ -5461,6 +6096,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2509.26012",
@@ -5493,6 +6130,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ICML 2026",
+   "venue_name": "International Conference on Machine Learning",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2509.24621",
@@ -5521,6 +6163,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2509.14746",
@@ -5553,6 +6197,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "IJCAI 2025",
+   "venue_name": "Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.24963/ijcai.2025/171",
@@ -5579,6 +6228,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "Scientific Reports 2025",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1038/s41598-025-17402-6",
@@ -5611,6 +6262,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Pattern Recognition 2026",
+   "venue_name": "",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1016/j.patcog.2025.112378",
@@ -5640,6 +6295,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICCV 2025",
+   "venue_name": "IEEE/CVF International Conference on Computer Vision",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2508.14039",
@@ -5671,6 +6331,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2508.11272",
@@ -5701,6 +6363,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2508.04424",
@@ -5732,6 +6396,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "KDD 2025",
+   "venue_name": "Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3711896.3736982",
@@ -5756,6 +6425,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "Scientific Reports 2025",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1038/s41598-025-07798-6",
@@ -5782,6 +6453,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICLR 2025",
+   "venue_name": "International Conference on Learning Representations",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2507.14902",
@@ -5809,6 +6485,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "SMC 2025",
+   "venue_name": "IEEE International Conference on Systems, Man, and Cybernetics",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2507.12823",
@@ -5835,6 +6515,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "SMC 2025",
+   "venue_name": "IEEE International Conference on Systems, Man, and Cybernetics",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2507.12819",
@@ -5863,6 +6547,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICML 2025",
+   "venue_name": "International Conference on Machine Learning",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2507.12416",
@@ -5890,6 +6579,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "Visual Intelligence 2025",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/s44267-025-00086-x",
@@ -5918,6 +6609,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "SIGIR 2025",
+   "venue_name": "Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3726302.3730074",
@@ -5944,6 +6640,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2507.07135",
@@ -5975,6 +6673,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2507.05970",
@@ -6004,6 +6704,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ACM MM 2025",
+   "venue_name": "Proceedings of the 33rd ACM International Conference on Multimedia",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2507.05631",
@@ -6035,6 +6740,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "IJCNN 2025",
+   "venue_name": "International Joint Conference on Neural Networks",
+   "rank": {
+    "ccf": "C",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/ijcnn64981.2025.11227555",
@@ -6062,6 +6772,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICME 2025",
+   "venue_name": "IEEE International Conference on Multimedia and Expo",
+   "rank": {
+    "ccf": "B",
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/icme59968.2025.11209393",
@@ -6090,6 +6805,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICMR 2025",
+   "venue_name": "International Conference on Multimedia Retrieval",
+   "rank": {
+    "ccf": "B",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3731715.3733444",
@@ -6115,6 +6835,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICMR 2025",
+   "venue_name": "International Conference on Multimedia Retrieval",
+   "rank": {
+    "ccf": "B",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3731715.3733377",
@@ -6145,6 +6870,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICMR 2025",
+   "venue_name": "International Conference on Multimedia Retrieval",
+   "rank": {
+    "ccf": "B",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3731715.3733298",
@@ -6175,6 +6905,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICMR 2025",
+   "venue_name": "International Conference on Multimedia Retrieval",
+   "rank": {
+    "ccf": "B",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3731715.3733293",
@@ -6201,7 +6936,9 @@
    "date": "2025-06-23",
    "year": 2025,
    "added": "2026-12-30",
-   "venue": "Proceedings of the 6th Workshop on Intelligent Cross-Data Analysis and Retrieval 2025",
+   "venue": "ICDAR Workshop, ICMR 2025",
+   "venue_name": "Proceedings of the 6th Workshop on Intelligent Cross-Data Analysis and Retrieval",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3733566.3734431",
@@ -6228,7 +6965,9 @@
    "date": "2025-06-23",
    "year": 2025,
    "added": "2026-12-30",
-   "venue": "Proceedings of the 6th Workshop on Intelligent Cross-Data Analysis and Retrieval 2025",
+   "venue": "ICDAR Workshop, ICMR 2025",
+   "venue_name": "Proceedings of the 6th Workshop on Intelligent Cross-Data Analysis and Retrieval",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3733566.3734428",
@@ -6255,6 +6994,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "CVPR 2025",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cvpr52734.2025.02764",
@@ -6283,6 +7027,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "CVPR 2025",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cvpr52734.2025.01828",
@@ -6313,6 +7062,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "CVPR 2025",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cvpr52734.2025.00376",
@@ -6337,6 +7091,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2506.06602",
@@ -6365,6 +7121,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "CVPR 2025",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2505.20764",
@@ -6397,6 +7158,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2505.19952",
@@ -6427,6 +7190,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2505.19707",
@@ -6461,6 +7226,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2505.17796",
@@ -6491,6 +7258,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "IEEE TCSVT 2026",
+   "venue_name": "IEEE Transactions on Circuits and Systems for Video Technology",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2504.17990",
@@ -6519,6 +7290,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICLR 2025",
+   "venue_name": "International Conference on Learning Representations",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/2f8b56543953d60f262fb2c4b85c50b3-Paper-Conference.pdf",
@@ -6548,6 +7324,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICLR 2025",
+   "venue_name": "International Conference on Learning Representations",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/2dae7d1ccf1edf76f8ce7c282bdf4730-Paper-Conference.pdf",
@@ -6577,6 +7358,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2504.10995",
@@ -6606,6 +7389,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "AAAI 2025",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1609/aaai.v39i5.32541",
@@ -6632,6 +7420,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "IJCNN 2025",
+   "venue_name": "International Joint Conference on Neural Networks",
+   "rank": {
+    "ccf": "C",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2504.00812",
@@ -6663,6 +7456,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICCV 2025",
+   "venue_name": "IEEE/CVF International Conference on Computer Vision",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2503.22884",
@@ -6695,6 +7493,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2503.21309",
@@ -6727,6 +7527,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "CVPR 2025",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2503.19910",
@@ -6757,6 +7562,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "CVPRW 2025",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops",
+   "rank": {},
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2503.17871",
@@ -6788,6 +7595,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "CVPR 2025",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2503.17109",
@@ -6818,6 +7630,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ACM TOMM 2025",
+   "venue_name": "ACM Transactions on Multimedia Computing, Communications, and Applications",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3723879",
@@ -6846,13 +7662,18 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "WWW 2025",
+   "venue_name": "Proceedings of the ACM Web Conference",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2503.10166",
     "pdf": "https://arxiv.org/pdf/2503.10166",
     "scholar": "https://scholar.google.com/scholar?q=%22ImageScope%3A+Unifying+Language-Guided+Image+Retrieval+via+Large+Multimodal+Model+Collective+Reasoning%22"
    },
-   "bibtex": "@inproceedings{luo2025imagescope,\n  title={ImageScope: Unifying Language-Guided Image Retrieval via Large Multimodal Model Collective Reasoning},\n  author={Luo, Pengfei and Zhou, Jingbo and Xu, Tong and Xia, Yuan and Xu, Linli and Chen, Enhong},\n  booktitle={WWW},\n  year={2025}\n}",
+   "bibtex": "@inproceedings{luo2025imagescope,\n  title={ImageScope: Unifying Language-Guided Image Retrieval via Large Multimodal Model Collective Reasoning},\n  author={Luo, Pengfei and Zhou, Jingbo and Xu, Tong and Xia, Yuan and Xu, Linli and Chen, Enhong},\n  booktitle={Proceedings of the ACM Web Conference},\n  year={2025}\n}",
    "checked": false,
    "task": "image",
    "domains": [],
@@ -6876,6 +7697,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICASSP 2025",
+   "venue_name": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2504.04339",
@@ -6907,6 +7732,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICASSP 2025",
+   "venue_name": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/icassp49660.2025.10890642",
@@ -6936,6 +7765,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICASSP 2025",
+   "venue_name": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/icassp49660.2025.10888153",
@@ -6963,6 +7796,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "Pattern Recognition 2026",
+   "venue_name": "",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2503.05204",
@@ -7000,6 +7837,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2503.01334",
@@ -7027,6 +7866,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICCV 2025",
+   "venue_name": "IEEE/CVF International Conference on Computer Vision",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2502.20826",
@@ -7054,6 +7898,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "Applied Intelligence 2025",
+   "venue_name": "",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/s10489-025-06372-x",
@@ -7081,6 +7929,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "WACV 2025",
+   "venue_name": "IEEE/CVF Winter Conference on Applications of Computer Vision",
+   "rank": {
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/wacv61041.2025.00578",
@@ -7109,6 +7961,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ACM TOIS 2025",
+   "venue_name": "ACM Transactions on Information Systems",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2502.18495",
@@ -7136,6 +7992,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICAIIC 2025",
+   "venue_name": "International Conference on Artificial Intelligence in Information and Communication",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/icaiic64266.2025.10920824",
@@ -7162,6 +8020,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "arXiv 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2502.08254",
@@ -7192,6 +8052,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "ECCV 2026",
+   "venue_name": "European Conference on Computer Vision",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2502.07221",
@@ -7223,6 +8088,10 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "WACV 2026",
+   "venue_name": "IEEE/CVF Winter Conference on Applications of Computer Vision",
+   "rank": {
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2502.07215",
@@ -7252,6 +8121,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICASSP 2025",
+   "venue_name": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2501.13968",
@@ -7281,6 +8154,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "COLING 2025",
+   "venue_name": "Proceedings of the 31st International Conference on Computational Linguistics",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "pdf": "https://aclanthology.org/2025.coling-main.125.pdf",
@@ -7313,6 +8190,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "WACV 2025",
+   "venue_name": "IEEE/CVF Winter Conference on Applications of Computer Vision",
+   "rank": {
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2501.08347",
@@ -7345,6 +8226,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "NeurIPS 2025",
+   "venue_name": "Advances in Neural Information Processing Systems 38",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2510.25387",
@@ -7374,6 +8260,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "NeurIPS 2025",
+   "venue_name": "Advances in Neural Information Processing Systems 38",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2506.05274",
@@ -7404,6 +8295,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "IEEE TMM 2025",
+   "venue_name": "IEEE Transactions on Multimedia",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2504.05316",
@@ -7428,7 +8323,11 @@
    "date": "2025-01-01",
    "year": 2025,
    "added": "2026-12-30",
-   "venue": "Poster Volume Ⅲ The 2025 Twenty-First International Conference on Intelligent Computing July 26-29, 2025 Ningbo, China 2025",
+   "venue": "ICIC 2025",
+   "venue_name": "Poster Volume Ⅲ The 2025 Twenty-First International Conference on Intelligent Computing July 26-29, 2025 Ningbo, China",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.65286/icic.v21i3.40056",
@@ -7456,6 +8355,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "NeurIPS 2025",
+   "venue_name": "Advances in Neural Information Processing Systems 38",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.52202/085713-3675",
@@ -7484,6 +8388,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "Preprint 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "doi": "https://doi.org/10.2139/ssrn.5600653",
@@ -7509,6 +8415,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "Preprint 2025",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "doi": "https://doi.org/10.2139/ssrn.5337753",
@@ -7540,6 +8448,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ACL 2025",
+   "venue_name": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.18653/v1/2025.acl-long.61",
@@ -7563,6 +8476,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "E-Commerce Letters 2025",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.12677/ecl.2025.14124723",
@@ -7588,6 +8503,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "IEEE TIP 2025",
+   "venue_name": "IEEE Transactions on Image Processing",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tip.2025.3628454",
@@ -7615,6 +8534,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "IEEE TGRS 2025",
+   "venue_name": "IEEE Transactions on Geoscience and Remote Sensing",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tgrs.2025.3572827",
@@ -7640,7 +8563,11 @@
    "date": "2025-01-01",
    "year": 2025,
    "added": "2026-12-30",
-   "venue": "Advanced Intelligent Computing Technology and Applications 2025",
+   "venue": "ICIC 2025",
+   "venue_name": "Advanced Intelligent Computing Technology and Applications",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-981-96-9961-2_24",
@@ -7668,7 +8595,11 @@
    "date": "2025-01-01",
    "year": 2025,
    "added": "2026-12-30",
-   "venue": "Advanced Intelligent Computing Technology and Applications 2025",
+   "venue": "ICIC 2025",
+   "venue_name": "Advanced Intelligent Computing Technology and Applications",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-981-96-9921-6_30",
@@ -7696,7 +8627,11 @@
    "date": "2025-01-01",
    "year": 2025,
    "added": "2026-12-30",
-   "venue": "Advanced Intelligent Computing Technology and Applications 2025",
+   "venue": "ICIC 2025",
+   "venue_name": "Advanced Intelligent Computing Technology and Applications",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-981-96-9908-7_42",
@@ -7724,7 +8659,11 @@
    "date": "2025-01-01",
    "year": 2025,
    "added": "2026-12-30",
-   "venue": "Advanced Intelligent Computing Technology and Applications 2025",
+   "venue": "ICIC 2025",
+   "venue_name": "Advanced Intelligent Computing Technology and Applications",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-981-96-9884-4_24",
@@ -7752,6 +8691,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "Structural, Syntactic, and Statistical Pattern Recognition 2025",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-3-031-80507-3_14",
@@ -7783,6 +8724,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ACL 2025",
+   "venue_name": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2412.14475",
@@ -7812,6 +8758,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "AAAI 2025",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2412.11087",
@@ -7846,6 +8797,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "CVPR 2025",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2412.11077",
@@ -7876,6 +8832,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ICDM 2024",
+   "venue_name": "IEEE International Conference on Data Mining",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/icdm59182.2024.00054",
@@ -7904,6 +8865,8 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "arXiv 2024",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2412.05756",
@@ -7931,6 +8894,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ACCV 2024",
+   "venue_name": "Asian Conference on Computer Vision",
+   "rank": {
+    "ccf": "C",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-981-96-0960-4_15",
@@ -7960,6 +8928,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "WACV 2025",
+   "venue_name": "IEEE/CVF Winter Conference on Applications of Computer Vision",
+   "rank": {
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2412.03297",
@@ -7988,6 +8960,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "CVPR 2025",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2411.16752",
@@ -8015,6 +8992,11 @@
    "year": 2026,
    "added": "2026-12-30",
    "venue": "AAAI 2026",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2410.23736",
@@ -8044,6 +9026,8 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "GCCE 2024",
+   "venue_name": "IEEE 13th Global Conference on Consumer Electronics",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/gcce62371.2024.10760666",
@@ -8073,6 +9057,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ACM MM 2024",
+   "venue_name": "Proceedings of the 32nd ACM International Conference on Multimedia",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3664647.3681649",
@@ -8099,6 +9088,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ACM MM 2024",
+   "venue_name": "Proceedings of the 32nd ACM International Conference on Multimedia",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3664647.3681493",
@@ -8129,6 +9123,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "Pattern Recognition 2025",
+   "venue_name": "",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2410.18715",
@@ -8157,6 +9155,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ECAI 2024",
+   "venue_name": "",
+   "rank": {
+    "ccf": "B",
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.3233/faia240552",
@@ -8184,6 +9187,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ACM TOIS 2025",
+   "venue_name": "ACM Transactions on Information Systems",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3699715",
@@ -8208,6 +9215,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ECCVW 2025",
+   "venue_name": "European Conference on Computer Vision 2024 Workshops",
+   "rank": {},
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2410.01536",
@@ -8237,6 +9246,8 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "Technologies and Applications of Artificial Intelligence 2025",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2409.04918",
@@ -8266,6 +9277,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "EMNLP 2024",
+   "venue_name": "Conference on Empirical Methods in Natural Language Processing",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2408.11305",
@@ -8297,6 +9313,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ECCV 2024",
+   "venue_name": "European Conference on Computer Vision",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2407.16658",
@@ -8328,6 +9349,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ICME 2024",
+   "venue_name": "IEEE International Conference on Multimedia and Expo",
+   "rank": {
+    "ccf": "B",
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/icme57554.2024.10687730",
@@ -8354,6 +9380,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ICME 2024",
+   "venue_name": "IEEE International Conference on Multimedia and Expo",
+   "rank": {
+    "ccf": "B",
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/icme57554.2024.10687702",
@@ -8382,6 +9413,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "SIGIR 2024",
+   "venue_name": "Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2503.19296",
@@ -8411,6 +9447,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "SIGIR 2024",
+   "venue_name": "Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3626772.3657740",
@@ -8439,6 +9480,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "IJCNN 2025",
+   "venue_name": "International Joint Conference on Neural Networks",
+   "rank": {
+    "ccf": "C",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2407.06001",
@@ -8467,6 +9513,8 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "arXiv 2024",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2407.05795",
@@ -8495,6 +9543,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ICIP 2024",
+   "venue_name": "IEEE International Conference on Image Processing",
+   "rank": {
+    "ccf": "C",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2406.18836",
@@ -8527,6 +9580,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "CVPR 2025",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2406.10079",
@@ -8557,6 +9615,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICCV 2025",
+   "venue_name": "IEEE/CVF International Conference on Computer Vision",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2406.09188",
@@ -8586,6 +9649,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ACL 2024",
+   "venue_name": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2406.04292",
@@ -8615,6 +9683,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ICMR 2024",
+   "venue_name": "International Conference on Multimedia Retrieval",
+   "rank": {
+    "ccf": "B",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3652583.3657611",
@@ -8643,13 +9716,18 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "SIGIR 2024",
+   "venue_name": "Proceedings of the International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2405.19149",
     "pdf": "https://arxiv.org/pdf/2405.19149",
     "scholar": "https://scholar.google.com/scholar?q=%22CaLa%3A+Complementary+Association+Learning+for+Augmenting+Composed+Image+Retrieval%22"
    },
-   "bibtex": "@inproceedings{jiang2024cala,\n  title={CaLa: Complementary Association Learning for Augmenting Composed Image Retrieval},\n  author={Jiang, Xintong and Wang, Yaxiong and Li, Mengjian and Wu, Yujiao and Hu, Bingwen and Qian, Xueming},\n  booktitle={SIGIR},\n  year={2024}\n}",
+   "bibtex": "@inproceedings{jiang2024cala,\n  title={CaLa: Complementary Association Learning for Augmenting Composed Image Retrieval},\n  author={Jiang, Xintong and Wang, Yaxiong and Li, Mengjian and Wu, Yujiao and Hu, Bingwen and Qian, Xueming},\n  booktitle={Proceedings of the International ACM SIGIR Conference on Research and Development in Information Retrieval},\n  year={2024}\n}",
    "checked": false,
    "task": "image",
    "domains": [],
@@ -8673,6 +9751,8 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "IGARSS 2024",
+   "venue_name": "IEEE International Geoscience and Remote Sensing Symposium",
+   "rank": {},
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2405.15587",
@@ -8706,6 +9786,10 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "IEEE TCSVT 2024",
+   "venue_name": "IEEE Transactions on Circuits and Systems for Video Technology",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tcsvt.2024.3401006",
@@ -8732,6 +9816,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "IEEE TPAMI 2025",
+   "venue_name": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2405.02951",
@@ -8762,6 +9850,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ECCV 2024",
+   "venue_name": "European Conference on Computer Vision",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2405.00571",
@@ -8792,6 +9885,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "SIGIR 2024",
+   "venue_name": "Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2404.15875",
@@ -8820,6 +9918,8 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "CVPRW 2024",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops",
+   "rank": {},
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2404.15790",
@@ -8851,6 +9951,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "CVPR 2024",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2404.15516",
@@ -8878,6 +9983,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ACM MM 2024",
+   "venue_name": "Proceedings of the 32nd ACM International Conference on Multimedia",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2404.11317",
@@ -8911,6 +10021,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ICML 2024",
+   "venue_name": "International Conference on Machine Learning",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2403.19651",
@@ -8942,6 +10057,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "CVPR 2024",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2403.16997",
@@ -8971,6 +10091,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "CVPR 2024",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2403.16005",
@@ -8999,6 +10124,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "AAAI 2024",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1609/aaai.v38i6.28334",
@@ -9025,6 +10155,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "AAAI 2024",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1609/aaai.v38i3.28004",
@@ -9053,6 +10188,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "AAAI 2024",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1609/aaai.v38i3.27956",
@@ -9084,6 +10224,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "AAAI 2024",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1609/aaai.v38i2.27885",
@@ -9114,6 +10259,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "CVPR 2024",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2403.07222",
@@ -9146,6 +10296,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ICLR 2024",
+   "venue_name": "International Conference on Learning Representations",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2403.01431",
@@ -9172,6 +10327,10 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ACM TOMM 2024",
+   "venue_name": "ACM Transactions on Multimedia Computing, Communications, and Applications",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3640345",
@@ -9203,6 +10362,10 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ACM TOMM 2024",
+   "venue_name": "ACM Transactions on Multimedia Computing, Communications, and Applications",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3639469",
@@ -9231,6 +10394,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "NeurIPS 2024",
+   "venue_name": "Advances in Neural Information Processing Systems 37",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.52202/079017-0647",
@@ -9258,6 +10426,8 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ACL Findings 2024",
+   "venue_name": "Findings of the Association for Computational Linguistics ACL",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.18653/v1/2024.findings-acl.311",
@@ -9286,6 +10456,10 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "IEEE TMM 2024",
+   "venue_name": "IEEE Transactions on Multimedia",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tmm.2024.3417694",
@@ -9313,6 +10487,10 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "IEEE TMM 2024",
+   "venue_name": "IEEE Transactions on Multimedia",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tmm.2024.3369898",
@@ -9341,6 +10519,10 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "IEEE TIP 2024",
+   "venue_name": "IEEE Transactions on Image Processing",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tip.2024.3359062",
@@ -9368,6 +10550,10 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "IEEE TGRS 2024",
+   "venue_name": "IEEE Transactions on Geoscience and Remote Sensing",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tgrs.2024.3404605",
@@ -9397,6 +10583,10 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "Image and Vision Computing 2025",
+   "venue_name": "",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1016/j.imavis.2025.105634",
@@ -9423,7 +10613,11 @@
    "date": "2024-01-01",
    "year": 2024,
    "added": "2026-12-30",
-   "venue": "Advanced Intelligent Computing Technology and Applications 2024",
+   "venue": "ICIC 2024",
+   "venue_name": "Advanced Intelligent Computing Technology and Applications",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-981-97-5675-9_38",
@@ -9455,6 +10649,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "AAAI 2025",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2312.12273",
@@ -9482,6 +10681,8 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "arXiv 2023",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2312.08924",
@@ -9512,6 +10713,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "CVPR 2024",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2312.01998",
@@ -9541,6 +10747,8 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "AI 2023: Advances in Artificial Intelligence 2023",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-981-99-8388-9_16",
@@ -9569,6 +10777,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "NeurIPS 2025",
+   "venue_name": "Advances in Neural Information Processing Systems 38",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2311.16515",
@@ -9599,6 +10812,8 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "NeurIPS Workshop 2023",
+   "venue_name": "Advances in Neural Information Processing Systems Workshop",
+   "rank": {},
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2311.14837",
@@ -9627,6 +10842,11 @@
    "year": 2025,
    "added": "2026-12-30",
    "venue": "ICME 2025",
+   "venue_name": "IEEE International Conference on Multimedia and Expo",
+   "rank": {
+    "ccf": "B",
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2311.07622",
@@ -9654,6 +10874,10 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "Multimedia Tools and Applications 2023",
+   "venue_name": "",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/s11042-023-17531-y",
@@ -9682,7 +10906,9 @@
    "date": "2023-10-26",
    "year": 2023,
    "added": "2026-12-30",
-   "venue": "Proceedings of the 1st Workshop on Large Generative Models Meet Multimodal Applications 2023",
+   "venue": "LGM3A Workshop, ACM MM 2023",
+   "venue_name": "Proceedings of the 1st Workshop on Large Generative Models Meet Multimodal Applications",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3607827.3616844",
@@ -9712,6 +10938,11 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "ACM MM 2023",
+   "venue_name": "Proceedings of the 31st ACM International Conference on Multimedia",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3581783.3611885",
@@ -9738,6 +10969,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ICLR 2024",
+   "venue_name": "International Conference on Learning Representations",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2310.09291",
@@ -9771,6 +11007,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "ICLR 2024",
+   "venue_name": "International Conference on Learning Representations",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2310.05473",
@@ -9797,6 +11038,8 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "arXiv 2023",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2310.01358",
@@ -9825,6 +11068,8 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "ICCVW 2023",
+   "venue_name": "IEEE/CVF International Conference on Computer Vision Workshops",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/iccvw60793.2023.00293",
@@ -9855,6 +11100,11 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "ICCV 2023",
+   "venue_name": "IEEE/CVF International Conference on Computer Vision",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/iccv51070.2023.01040",
@@ -9886,6 +11136,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "AAAI 2024",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2309.16137",
@@ -9917,6 +11172,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "AAAI 2024",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2309.09531",
@@ -9946,6 +11206,8 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "arXiv 2023",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2309.02169",
@@ -9974,6 +11236,11 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "ACM MM 2023",
+   "venue_name": "Proceedings of the 31st ACM International Conference on Multimedia",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2309.01366",
@@ -10001,6 +11268,8 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "arXiv 2023",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2308.16649",
@@ -10028,6 +11297,10 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "IEEE TPAMI 2024",
+   "venue_name": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2308.14746",
@@ -10056,6 +11329,10 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "ACM TOMM 2023",
+   "venue_name": "ACM Transactions on Multimedia Computing, Communications, and Applications",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2308.11485",
@@ -10087,6 +11364,10 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "IEEE TCSVT 2024",
+   "venue_name": "IEEE Transactions on Circuits and Systems for Video Technology",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tcsvt.2023.3306738",
@@ -10110,7 +11391,11 @@
    "date": "2023-08-16",
    "year": 2025,
    "added": "2026-12-30",
-   "venue": "Advanced Intelligent Computing Technology and Applications 2025",
+   "venue": "ICIC 2025",
+   "venue_name": "Advanced Intelligent Computing Technology and Applications",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2308.08131",
@@ -10141,6 +11426,8 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "ICMEW 2023",
+   "venue_name": "IEEE International Conference on Multimedia and Expo Workshops",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/icmew59549.2023.00077",
@@ -10165,6 +11452,11 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "ICME 2023",
+   "venue_name": "IEEE International Conference on Multimedia and Expo",
+   "rank": {
+    "ccf": "B",
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/icme55011.2023.00027",
@@ -10194,6 +11486,11 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "AAAI 2023",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1609/aaai.v37i4.25597",
@@ -10221,6 +11518,8 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "arXiv 2023",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2306.07272",
@@ -10246,6 +11545,11 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "ICMR 2023",
+   "venue_name": "ACM International Conference on Multimedia Retrieval",
+   "rank": {
+    "ccf": "B",
+    "icore": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3591106.3592245",
@@ -10272,6 +11576,10 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "Knowledge-Based Systems 2024",
+   "venue_name": "",
+   "rank": {
+    "ccf": "C"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2306.02092",
@@ -10303,6 +11611,11 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "CVPR 2023",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cvpr52729.2023.01443",
@@ -10331,6 +11644,8 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "TMLR 2024",
+   "venue_name": "Transactions on Machine Learning Research",
+   "rank": {},
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2305.16304",
@@ -10361,6 +11676,10 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "IEEE TPAMI 2024",
+   "venue_name": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2305.09979",
@@ -10390,6 +11709,10 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "IEEE TMM 2024",
+   "venue_name": "IEEE Transactions on Multimedia",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tmm.2023.3273466",
@@ -10417,6 +11740,10 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "WACV 2024",
+   "venue_name": "IEEE/CVF Winter Conference on Applications of Computer Vision",
+   "rank": {
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2303.16604",
@@ -10446,6 +11773,11 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "ICCV 2023",
+   "venue_name": "IEEE/CVF International Conference on Computer Vision",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2303.15247",
@@ -10477,6 +11809,8 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "TMLR 2024",
+   "venue_name": "Transactions on Machine Learning Research",
+   "rank": {},
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2303.11916",
@@ -10505,6 +11839,11 @@
    "year": 2024,
    "added": "2026-12-30",
    "venue": "AAAI 2024",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2303.09429",
@@ -10535,6 +11874,11 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "CVPR 2023",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2303.02483",
@@ -10567,6 +11911,10 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "ACM TOMM 2023",
+   "venue_name": "ACM Transactions on Multimedia Computing, Communications, and Applications",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3584703",
@@ -10597,6 +11945,11 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "CVPR 2023",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2302.03084",
@@ -10628,6 +11981,10 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "IEEE TMM 2023",
+   "venue_name": "IEEE Transactions on Multimedia",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tmm.2023.3235495",
@@ -10655,6 +12012,10 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "IEEE TIP 2023",
+   "venue_name": "IEEE Transactions on Image Processing",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tip.2023.3299791",
@@ -10680,6 +12041,8 @@
    "year": 2022,
    "added": "2026-12-30",
    "venue": "Scientific Reports 2022",
+   "venue_name": "",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1038/s41598-022-25340-w",
@@ -10708,6 +12071,10 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "IEEE TMM 2023",
+   "venue_name": "IEEE Transactions on Multimedia",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tmm.2022.3222624",
@@ -10735,6 +12102,8 @@
    "year": 2022,
    "added": "2026-12-30",
    "venue": "arXiv 2022",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2211.07394",
@@ -10763,6 +12132,11 @@
    "year": 2022,
    "added": "2026-12-30",
    "venue": "SIGIR 2022",
+   "venue_name": "Proceedings of the 45th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3477495.3532047",
@@ -10789,6 +12163,8 @@
    "year": 2022,
    "added": "2026-12-30",
    "venue": "CVPRW 2022",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cvprw56347.2022.00543",
@@ -10815,6 +12191,11 @@
    "year": 2022,
    "added": "2026-12-30",
    "venue": "CVPR 2022",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cvpr52688.2022.02080",
@@ -10844,6 +12225,11 @@
    "year": 2022,
    "added": "2026-12-30",
    "venue": "CVPR 2022",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cvpr52688.2022.01371",
@@ -10872,6 +12258,11 @@
    "year": 2022,
    "added": "2026-12-30",
    "venue": "ICLR 2022",
+   "venue_name": "International Conference on Learning Representations",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2203.08101",
@@ -10898,6 +12289,10 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "WACV 2023",
+   "venue_name": "IEEE/CVF Winter Conference on Applications of Computer Vision",
+   "rank": {
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2203.03809",
@@ -10927,6 +12322,10 @@
    "year": 2022,
    "added": "2026-12-30",
    "venue": "ACM TOMM 2022",
+   "venue_name": "ACM Transactions on Multimedia Computing, Communications, and Applications",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3478642",
@@ -10956,6 +12355,11 @@
    "year": 2022,
    "added": "2026-12-30",
    "venue": "EMNLP 2022",
+   "venue_name": "Conference on Empirical Methods in Natural Language Processing",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2210.15028",
@@ -10988,6 +12392,11 @@
    "year": 2022,
    "added": "2026-12-30",
    "venue": "ECCV 2022",
+   "venue_name": "European Conference on Computer Vision",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2207.08150",
@@ -11019,6 +12428,8 @@
    "year": 2022,
    "added": "2026-12-30",
    "venue": "EMNLP Findings 2022",
+   "venue_name": "Findings of the Association for Computational Linguistics: EMNLP",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.18653/v1/2022.findings-emnlp.92",
@@ -11046,6 +12457,10 @@
    "year": 2022,
    "added": "2026-12-30",
    "venue": "IEEE TIP 2022",
+   "venue_name": "IEEE Transactions on Image Processing",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tip.2022.3204213",
@@ -11071,6 +12486,10 @@
    "year": 2022,
    "added": "2026-12-30",
    "venue": "IEEE TIP 2022",
+   "venue_name": "IEEE Transactions on Image Processing",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tip.2021.3138302",
@@ -11095,6 +12514,8 @@
    "year": 2021,
    "added": "2026-12-30",
    "venue": "NICS 2021",
+   "venue_name": "8th NAFOSTED Conference on Information and Computer Science",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/nics54270.2021.9701539",
@@ -11121,6 +12542,11 @@
    "year": 2021,
    "added": "2026-12-30",
    "venue": "MM Asia 2021",
+   "venue_name": "ACM Multimedia Asia",
+   "rank": {
+    "ccf": "C",
+    "icore": "C"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3469877.3490601",
@@ -11147,6 +12573,11 @@
    "year": 2021,
    "added": "2026-12-30",
    "venue": "ACM MM 2021",
+   "venue_name": "Proceedings of the 29th ACM International Conference on Multimedia",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3474085.3475483",
@@ -11175,6 +12606,10 @@
    "year": 2023,
    "added": "2026-12-30",
    "venue": "IEEE TMM 2023",
+   "venue_name": "IEEE Transactions on Multimedia",
+   "rank": {
+    "ccf": "A"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/tmm.2022.3208742",
@@ -11201,6 +12636,11 @@
    "year": 2021,
    "added": "2026-12-30",
    "venue": "ICCV 2021",
+   "venue_name": "IEEE/CVF International Conference on Computer Vision",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2108.04024",
@@ -11233,6 +12673,11 @@
    "year": 2021,
    "added": "2026-12-30",
    "venue": "SIGIR 2021",
+   "venue_name": "Proceedings of the 44th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3404835.3462967",
@@ -11257,6 +12702,11 @@
    "year": 2021,
    "added": "2026-12-30",
    "venue": "SIGIR 2021",
+   "venue_name": "Proceedings of the 44th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3404835.3462881",
@@ -11287,6 +12737,8 @@
    "year": 2021,
    "added": "2026-12-30",
    "venue": "CVPRW 2021",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops",
+   "rank": {},
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cvprw53098.2021.00448",
@@ -11312,6 +12764,11 @@
    "year": 2021,
    "added": "2026-12-30",
    "venue": "CVPR 2021",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cvpr46437.2021.00086",
@@ -11338,6 +12795,11 @@
    "year": 2021,
    "added": "2026-12-30",
    "venue": "AAAI 2021",
+   "venue_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1609/aaai.v35i2.16271",
@@ -11366,6 +12828,10 @@
    "year": 2021,
    "added": "2026-12-30",
    "venue": "ICASSP 2021",
+   "venue_name": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+   "rank": {
+    "ccf": "B"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/icassp39728.2021.9414436",
@@ -11392,6 +12858,8 @@
    "year": 2021,
    "added": "2026-12-30",
    "venue": "arXiv 2021",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2104.03015",
@@ -11420,6 +12888,11 @@
    "year": 2020,
    "added": "2026-12-30",
    "venue": "ACM MM 2020",
+   "venue_name": "Proceedings of the 28th ACM International Conference on Multimedia",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1145/3394171.3413917",
@@ -11448,6 +12921,10 @@
    "year": 2022,
    "added": "2026-12-30",
    "venue": "WACV 2022",
+   "venue_name": "IEEE/CVF Winter Conference on Applications of Computer Vision",
+   "rank": {
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2009.01485",
@@ -11477,6 +12954,8 @@
    "year": 2020,
    "added": "2026-12-30",
    "venue": "arXiv 2020",
+   "venue_name": "",
+   "rank": {},
    "published": false,
    "links": {
     "arxiv": "https://arxiv.org/abs/2007.00145",
@@ -11505,6 +12984,10 @@
    "year": 2021,
    "added": "2026-12-30",
    "venue": "WACV 2021",
+   "venue_name": "IEEE Winter Conference on Applications of Computer Vision",
+   "rank": {
+    "icore": "A"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2006.11149",
@@ -11534,6 +13017,11 @@
    "year": 2020,
    "added": "2026-12-30",
    "venue": "CVPR 2020",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cvpr42600.2020.00365",
@@ -11559,6 +13047,11 @@
    "year": 2020,
    "added": "2026-12-30",
    "venue": "CVPR 2020",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1109/cvpr42600.2020.00307",
@@ -11583,6 +13076,11 @@
    "year": 2020,
    "added": "2026-12-30",
    "venue": "ECCV 2020",
+   "venue_name": "European Conference on Computer Vision",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "doi": "https://doi.org/10.1007/978-3-030-58542-6_9",
@@ -11612,6 +13110,11 @@
    "year": 2021,
    "added": "2026-12-30",
    "venue": "CVPR 2021",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/1905.12794",
@@ -11645,6 +13148,11 @@
    "year": 2019,
    "added": "2026-12-30",
    "venue": "CVPR 2019",
+   "venue_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/1812.07119",
@@ -11677,6 +13185,11 @@
    "year": 2018,
    "added": "2026-12-30",
    "venue": "NeurIPS 2018",
+   "venue_name": "Advances in Neural Information Processing Systems",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
    "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/1805.00145",

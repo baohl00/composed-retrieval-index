@@ -102,7 +102,23 @@ def merge(records):
 VENUES = (r"CVPR|ICCV|ECCV|WACV|ACCV|BMVC|NeurIPS|ICLR|ICML|AAAI|IJCAI|SIGIR|ACM ?MM|MM|ICMR|ICME|ICASSP|ICIP|ICPR|"
           r"EMNLP|NAACL|EACL|ACL|COLING|KDD|WWW|CIKM|WSDM|ECIR|TMLR|TPAMI|TIP|TMM|TOMM|TCSVT|TOIS")
 FULL = {"ICLR": "International Conference on Learning Representations", "ICML": "International Conference on Machine Learning",
-        "TMLR": "Transactions on Machine Learning Research", "NeurIPS": "Advances in Neural Information Processing Systems"}
+        "TMLR": "Transactions on Machine Learning Research", "NeurIPS": "Advances in Neural Information Processing Systems",
+        "AAAI": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "CVPR": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+        "ICCV": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
+        "ECCV": "European Conference on Computer Vision", "ACCV": "Proceedings of the Asian Conference on Computer Vision",
+        "WACV": "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision",
+        "BMVC": "Proceedings of the British Machine Vision Conference",
+        "ACL": "Proceedings of the Annual Meeting of the Association for Computational Linguistics",
+        "EMNLP": "Proceedings of the Conference on Empirical Methods in Natural Language Processing",
+        "SIGIR": "Proceedings of the International ACM SIGIR Conference on Research and Development in Information Retrieval",
+        "ACM MM": "Proceedings of the ACM International Conference on Multimedia", "WWW": "Proceedings of the ACM Web Conference",
+        "ICMR": "Proceedings of the International Conference on Multimedia Retrieval",
+        "ICME": "IEEE International Conference on Multimedia and Expo",
+        "ICASSP": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+        "TPAMI": "IEEE Transactions on Pattern Analysis and Machine Intelligence", "TIP": "IEEE Transactions on Image Processing",
+        "TMM": "IEEE Transactions on Multimedia", "TCSVT": "IEEE Transactions on Circuits and Systems for Video Technology",
+        "TOMM": "ACM Transactions on Multimedia Computing, Communications, and Applications", "TOIS": "ACM Transactions on Information Systems"}
 
 
 def comment_venue(r):
@@ -120,7 +136,7 @@ def comment_venue(r):
     if re.search(r"workshop", c, re.I) and not extra:
         extra = " Workshop"
     journal = s in ("TMLR", "TPAMI", "TIP", "TMM", "TOMM", "TCSVT", "TOIS")
-    return {"name": FULL.get(s, s) + extra, "short": s + extra, "kind": "journal" if journal else "proceedings",
+    return {"name": FULL.get(s, s) + extra, "short": {"TPAMI": "IEEE ", "TIP": "IEEE ", "TMM": "IEEE ", "TCSVT": "IEEE ", "TOMM": "ACM ", "TOIS": "ACM "}.get(s, "") + s + extra, "kind": "journal" if journal else "proceedings",
             "year": year, "from_comment": True}
 
 
@@ -216,8 +232,22 @@ def fetch(records, full, extra, status):
 
 # ---------- output ----------
 
+def venue_name(pub):
+    """Full venue name, or nothing when the short label already says it."""
+    n = re.sub(r"\s*\([A-Z][^()]*\)\s*$", "", pub.get("name", ""))
+    n = re.sub(r"^(?:[A-Z]+ )?20\d\d (?:- 20\d\d )?|^Proceedings of the 20\d\d ", "", n)
+    n = re.sub(r"^Computer Vision \u2013 (?=[A-Z]{4})", "", n)
+    if n.startswith("ECCV"):
+        n = n.replace("ECCV", "European Conference on Computer Vision")
+    if n.startswith("ACCV"):
+        n = n.replace("ACCV", "Asian Conference on Computer Vision")
+    n = re.sub(r"\s+20\d\d$", "", n)
+    return "" if n == pub.get("short") else n[:1].upper() + n[1:]
+
+
 def build(records, overrides):
     papers, keys = [], {}
+    ranks = load("venues.json", {})
     manual = {m["id"]: m for m in load("extra.json", {}).get("manual", [])}
     for r in merge({**records, **manual}):
         fix = {}
@@ -231,6 +261,8 @@ def build(records, overrides):
             if v:
                 r["pub"] = v
         pub = r.get("pub") or {}
+        if pub.get("doi"):  # publisher record: apply the current abbreviations
+            pub["short"] = bibtex.short_venue(pub["name"])
         r["year"] = pub.get("year") or int(r["date"][:4])
         lab = classify.labels(r["title"], r.get("abstract", ""))
         lab.update({k: fix[k] for k in ("task", "domains", "training", "method") if k in fix})
@@ -257,6 +289,7 @@ def build(records, overrides):
                        "date": r["date"], "year": r["year"], "added": r.get("first_seen", TODAY),
                        "venue": (f"{pub['short']} {r['year']}" if pub.get("short") else
                                  f"arXiv {r['year']}" if r.get("arxiv") else f"Preprint {r['year']}"),
+                       "venue_name": venue_name(pub), "rank": ranks.get(pub.get("short", ""), {}),
                        "published": bool(pub.get("short")), "links": links, "bibtex": bib,
                        "checked": bool({"training", "method"} & set(fix)), **lab})
     papers.sort(key=lambda p: (p["date"], p["id"]), reverse=True)

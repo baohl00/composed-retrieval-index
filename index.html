@@ -32,7 +32,9 @@
     <label>Task <select id="task"><option value="">Image and video</option><option value="image">Image</option><option value="video">Video</option></select></label>
     <label>Domain <select id="domain"><option value="">Any</option></select></label>
     <label>Order <select id="order"><option value="type">By training, then method</option><option value="new">Newest first</option></select></label>
+    <label class="tick"><input id="top" type="checkbox"> Top venues only</label>
     <label class="tick"><input id="open" type="checkbox"> Free PDF only</label>
+    <label class="tick"><input id="bib" type="checkbox" checked> Show BibTeX</label>
   </form>
   <div class="found"><p id="count" role="status"></p><div id="chips"></div>
     <button type="button" id="clear" hidden>Clear filters</button>
@@ -44,6 +46,7 @@
 <footer>
   <h2>About this index</h2>
   <p>A job runs every day, searches arXiv and Crossref for new papers on the topic, and rebuilds this page. Papers new to the index are sorted by keyword rules applied to the title and abstract, so some labels will be wrong until someone checks them.</p>
+  <p>Venue ranks come from two public lists: the China Computer Federation list (CCF, 2026: A, B, C), which covers conferences and journals, and the ICORE conference ranking (2026: A*, A, B, C). "Top venue" means CCF A or ICORE A*. Workshops, Findings papers and preprints carry no rank. No label means the venue is not on a list, or its rank has not been confirmed.</p>
   <p>BibTeX follows Google Scholar's layout but is built from arXiv and publisher records, because Google Scholar offers no feed and blocks automated copying. Each paper links to its Scholar page if you want Scholar's own version.</p>
   <p id="links"></p>
 </footer>

@@ -2,7 +2,7 @@
 
 A website that lists papers on composed image and video retrieval, sorted by training type and then by method. It refreshes itself every day.
 
-Each paper has its authors, venue, abstract, links (free PDF, arXiv, publisher, code, Google Scholar) and BibTeX with a copy button.
+Each paper has its authors, venue, abstract, venue rank, links (free PDF, arXiv, publisher, code, Google Scholar) and BibTeX with a copy button.
 
 ## How it works
 
@@ -19,6 +19,10 @@ New papers are sorted by keyword rules, so check them now and then. To fix one, 
 ```
 
 Other fields: `task` (`image`, `video`, `both`), `domains`, `code`, `pdf`, `url`, `title`, `abstract`, `pub`, and `"hide": true` to remove a paper. The allowed training and method names are at the top of `scripts/classify.py`. Pushing the change republishes the site.
+
+## Venue ranks
+
+`data/venues.json` maps a venue's short name to its CCF (2026) and ICORE (2026) rank. A venue that is missing there shows no rank.
 
 ## Add a missing paper
 

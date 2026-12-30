@@ -8,8 +8,9 @@ const el = (tag, props = {}, ...kids) => {
   n.append(...kids.filter(k => k != null && k !== ""));
   return n;
 };
-const F = { q: "", task: "", domain: "", order: "type", open: false, training: "", method: "", year: "" };
+const F = { q: "", task: "", domain: "", order: "type", open: false, top: false, training: "", method: "", year: "" };
 let D, shown = [];
+const isTop = p => p.rank.ccf === "A" || p.rank.icore === "A*";
 const plural = n => `${n} paper${n === 1 ? "" : "s"}`;
 const fold = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/gi, "d").toLowerCase();
 const day = s => new Date(s.length > 10 ? s : s + "T00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
@@ -36,6 +37,7 @@ function match(p, skipMap) {
   if (F.task && p.task !== F.task && p.task !== "both") return false;
   if (F.domain && !p.domains.includes(F.domain)) return false;
   if (F.open && !p.links.pdf) return false;
+  if (F.top && !isTop(p)) return false;
   if (F.q && !fold(F.q).split(/\s+/).every(w => p.hay.includes(w))) return false;
   if (skipMap) return true;
   return (!F.training || p.training === F.training) && (!F.method || p.method === F.method) && (!F.year || col(p.year) === F.year);
@@ -88,30 +90,36 @@ function drawMap() {
 }
 
 const LINKS = [["pdf", "PDF"], ["arxiv", "arXiv"], ["doi", "Publisher"], ["page", "Paper page"], ["code", "Code"], ["scholar", "Google Scholar"]];
+const RANKS = [["ccf", "CCF", "China Computer Federation list, 2026"], ["icore", "ICORE", "ICORE conference ranking, 2026"]];
 function paper(p) {
-  const more = el("div", { className: "more", hidden: true, id: "m-" + p.id });
-  const toggle = el("button", { type: "button" }, p.abstract ? "Abstract and BibTeX" : "Show BibTeX");
-  toggle.setAttribute("aria-expanded", "false"); toggle.setAttribute("aria-controls", more.id);
-  toggle.onclick = () => {
-    if (!more.firstChild) more.append(p.abstract ? el("p", {}, p.abstract) : "", el("pre", { tabIndex: 0 }, p.bibtex));
-    more.hidden = !more.hidden; toggle.setAttribute("aria-expanded", String(!more.hidden));
-  };
-  const cp = el("button", { type: "button", className: "copy" }, "Copy BibTeX");
-  cp.onclick = async () => {
-    if (await copy(p.bibtex)) return toast("BibTeX copied");
-    if (more.hidden) toggle.click(); toast("The browser blocked copying. Select the BibTeX below instead.");
-  };
   const main = LINKS.map(([k]) => p.links[k]).find(Boolean);
+  const venue = el("p", { className: "venue" + (p.published ? "" : " pre") }, el("strong", {}, p.venue));
+  for (const [k, n, t] of RANKS) if (p.rank[k]) venue.append(el("span", { className: "rank" + (/^A/.test(p.rank[k]) ? " high" : "") + (isTop(p) && /^(A\*|A)$/.test(p.rank[k]) && (k === "ccf" || p.rank[k] === "A*") ? " best" : ""), title: t }, `${n} ${p.rank[k]}`));
+  if (p.venue_name) venue.append(el("span", { className: "full" }, p.venue_name));
+
   const T = D.training[p.training], tags = el("p", { className: "tags" });
   if (F.order !== "type") tags.append(el("b", {}, T.name), p.method !== "other" ? `: ${D.methods[p.method]}. ` : ". ");
   tags.append({ image: "Image", video: "Video", both: "Image and video" }[p.task], p.domains.length ? `; ${p.domains.join(", ").toLowerCase()}` : "",
     `. First online ${day(p.date)}.`);
   const who = p.authors.length > 8 ? p.authors.slice(0, 7).join(", ") + ` and ${p.authors.length - 7} more` : p.authors.join(", ");
+
+  const pre = el("pre", { tabIndex: 0 }, p.bibtex);
+  const cp = el("button", { type: "button", className: "copy", "aria-label": `Copy BibTeX: ${p.title}` }, "Copy BibTeX");
+  cp.onclick = async () => {
+    if (await copy(p.bibtex)) return toast("BibTeX copied");
+    getSelection().selectAllChildren(pre); toast("The browser blocked copying. The BibTeX is selected, so copy it yourself.");
+  };
+  const acts = el("div", { className: "acts" }, ...LINKS.filter(([k]) => p.links[k] && safe(p.links[k])).map(([k, n]) => el("a", { href: p.links[k], rel: "noopener", "aria-label": `${n}: ${p.title}` }, n)));
+  const more = el("p", { className: "more", hidden: true, id: "m-" + p.id }, p.abstract);
+  if (p.abstract) {
+    const toggle = el("button", { type: "button" }, "Abstract");
+    toggle.setAttribute("aria-expanded", "false"); toggle.setAttribute("aria-controls", more.id);
+    toggle.onclick = () => { more.hidden = !more.hidden; toggle.setAttribute("aria-expanded", String(!more.hidden)); };
+    acts.append(toggle);
+  }
   return el("article", { className: "paper", style: `--c:var(--${p.training})` },
     el("h5", {}, safe(main) ? el("a", { href: main, rel: "noopener" }, p.title) : p.title),
-    el("div", { className: "venue" + (p.published ? "" : " pre") }, p.venue),
-    el("p", { className: "who" }, who), tags,
-    el("div", { className: "acts" }, ...LINKS.filter(([k]) => p.links[k] && safe(p.links[k])).map(([k, n]) => el("a", { href: p.links[k], rel: "noopener", "aria-label": `${n}: ${p.title}` }, n)), cp, toggle), more);
+    venue, el("p", { className: "who" }, who), el("div", { className: "bib" }, pre, cp), tags, acts, more);
 }
 
 function drawList() {
@@ -140,7 +148,7 @@ function drawList() {
   $("count").textContent = shown.length === D.papers.length ? `All ${plural(shown.length)}` : `${shown.length} of ${plural(D.papers.length)}`;
   const chips = [F.training && D.training[F.training].name, F.method && D.methods[F.method], F.year && (F.year === "early" ? `Up to ${cut()}` : F.year)].filter(Boolean);
   $("chips").replaceChildren(...chips.map(c => el("span", {}, c)));
-  $("clear").hidden = !(chips.length || F.q || F.task || F.domain || F.open);
+  $("clear").hidden = !(chips.length || F.q || F.task || F.domain || F.open || F.top);
   $("bibs").hidden = !shown.length;
 }
 
@@ -149,7 +157,7 @@ function draw() {
   const u = new URLSearchParams(Object.entries(F).filter(([k, v]) => v && !(k === "order" && v === "type")).map(([k, v]) => [k, v === true ? "1" : v]));
   try { history.replaceState(null, "", u.size ? "?" + u : location.pathname); } catch { /* opened from disk */ }
 }
-function sync() { for (const k of ["q", "task", "domain", "order"]) $(k).value = F[k]; $("open").checked = F.open; }
+function sync() { for (const k of ["q", "task", "domain", "order"]) $(k).value = F[k]; $("open").checked = F.open; $("top").checked = F.top; }
 
 async function start() {
   try {
@@ -160,25 +168,27 @@ async function start() {
     $("state").textContent = "The paper list did not load. Reload the page, or open data/papers.bib directly."; return;
   }
   D.last = Math.max(...D.papers.map(p => p.year));
-  for (const p of D.papers) p.hay = fold([p.title, p.authors.join(" "), p.abstract, p.venue, p.domains.join(" ")].join(" "));
+  for (const p of D.papers) p.hay = fold([p.title, p.authors.join(" "), p.abstract, p.venue, p.venue_name, p.domains.join(" ")].join(" "));
   const doms = [...new Set(D.papers.flatMap(p => p.domains))].sort();
   $("domain").append(...doms.map(d => el("option", { value: d }, d)));
   const week = new Date(Date.parse(D.updated) - 7 * 864e5).toISOString().slice(0, 10);
   const fresh = D.papers.filter(p => p.date >= week).length;
-  $("state").textContent = `${plural(D.papers.length)}, ${D.papers.filter(p => p.links.pdf).length} with a free PDF. ${fresh} from the past week. Last checked ${day(D.updated)}.`;
+  $("state").textContent = `${plural(D.papers.length)}, ${D.papers.filter(p => p.links.pdf).length} with a free PDF, ${D.papers.filter(isTop).length} at top-ranked venues. ${fresh} from the past week. Last checked ${day(D.updated)}.`;
   const u = new URLSearchParams(location.search);
   for (const k of ["q", "task", "domain", "order", "training", "method", "year"]) if (u.has(k)) F[k] = u.get(k);
   if (!D.training[F.training]) F.training = F.method = "";
   if (!D.methods[F.method]) F.method = "";
   if (!["type", "new"].includes(F.order)) F.order = "type";
-  F.open = u.get("open") === "1";
+  F.open = u.get("open") === "1"; F.top = u.get("top") === "1";
   sync(); draw();
   let t;
   $("q").oninput = () => { clearTimeout(t); t = setTimeout(() => { F.q = $("q").value.trim(); draw(); }, 150); };
   for (const k of ["task", "domain", "order"]) $(k).onchange = () => { F[k] = $(k).value; draw(); };
   $("open").onchange = () => { F.open = $("open").checked; draw(); };
+  $("top").onchange = () => { F.top = $("top").checked; draw(); };
+  $("bib").onchange = () => $("list").classList.toggle("nobib", !$("bib").checked);
   $("bar").onsubmit = e => e.preventDefault();
-  $("clear").onclick = () => { Object.assign(F, { q: "", task: "", domain: "", open: false, training: "", method: "", year: "" }); sync(); draw(); $("q").focus(); };
+  $("clear").onclick = () => { Object.assign(F, { q: "", task: "", domain: "", open: false, top: false, training: "", method: "", year: "" }); sync(); draw(); $("q").focus(); };
   $("bibs").onclick = () => {
     const a = el("a", { href: URL.createObjectURL(new Blob([shown.map(p => p.bibtex).join("\n\n") + "\n"], { type: "text/plain" })), download: "composed-retrieval.bib" });
     a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); toast(`${plural(shown.length)} saved as BibTeX`);
