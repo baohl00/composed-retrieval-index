@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:58Z",
+ "updated": "2026-12-31T09:35Z",
  "training": {
   "supervised": {
    "name": "Supervised",
@@ -1323,16 +1323,17 @@
    "date": "2026-08-26",
    "year": 2026,
    "added": "2026-12-30",
-   "venue": "arXiv 2026",
-   "venue_name": "",
+   "venue": "EMNLP Findings 2026",
+   "venue_name": "Findings of the Association for Computational Linguistics: EMNLP",
    "rank": {},
-   "published": false,
+   "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2608.25780",
     "pdf": "https://arxiv.org/pdf/2608.25780",
+    "doi": "https://doi.org/10.18653/2026.findings-emnlp.1247",
     "scholar": "https://scholar.google.com/scholar?q=%22PUMA%3A+Post-Hoc+Sparsification+of+Universal+Multimodal+Embeddings+for+Efficient+Retrieval%22"
    },
-   "bibtex": "@article{attimonelli2026puma,\n  title={PUMA: Post-Hoc Sparsification of Universal Multimodal Embeddings for Efficient Retrieval},\n  author={Attimonelli, Matteo and De Bellis, Alessandro and Nardini, Franco Maria and Pomo, Claudio and Rulli, Cosimo and Venturini, Rossano and Di Noia, Tommaso},\n  journal={arXiv preprint arXiv:2608.25780},\n  year={2026}\n}",
+   "bibtex": "@inproceedings{attimonelli2026puma,\n  title={PUMA: Post-Hoc Sparsification of Universal Multimodal Embeddings for Efficient Retrieval},\n  author={Attimonelli, Matteo and De Bellis, Alessandro and Nardini, Franco Maria and Pomo, Claudio and Rulli, Cosimo and Venturini, Rossano and Di Noia, Tommaso},\n  booktitle={Findings of the Association for Computational Linguistics: EMNLP 2026},\n  pages={26388--26401},\n  year={2026},\n  organization={Association for Computational Linguistics},\n  doi={10.18653/2026.findings-emnlp.1247}\n}",
    "checked": false,
    "task": "image",
    "domains": [],
@@ -1421,16 +1422,20 @@
    "date": "2026-08-21",
    "year": 2026,
    "added": "2026-12-30",
-   "venue": "arXiv 2026",
-   "venue_name": "",
-   "rank": {},
-   "published": false,
+   "venue": "EMNLP 2026",
+   "venue_name": "Conference on Empirical Methods in Natural Language Processing",
+   "rank": {
+    "ccf": "B",
+    "icore": "A*"
+   },
+   "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2608.20886",
     "pdf": "https://arxiv.org/pdf/2608.20886",
+    "doi": "https://doi.org/10.18653/2026.emnlp-main.332",
     "scholar": "https://scholar.google.com/scholar?q=%22EviRank%3A+Structured+Relevance+Evidence+for+Multimodal+Image+Re-ranking%22"
    },
-   "bibtex": "@article{du2026evirank,\n  title={EviRank: Structured Relevance Evidence for Multimodal Image Re-ranking},\n  author={Du, Enjun and Liu, Siyi and Chen, Zirong and Zuo, Xinyu and Luo, Jinwen and Tao, Ruiwen and Duan, Lisheng and Liang, Haijin and Ma, Jin and Pu, Junfu and Zhang, Yongqi},\n  journal={arXiv preprint arXiv:2608.20886},\n  year={2026}\n}",
+   "bibtex": "@inproceedings{du2026evirank,\n  title={EviRank: Structured Relevance Evidence for Multimodal Image Re-ranking},\n  author={Du, Enjun and Liu, Siyi and Chen, Zirong and Zuo, Xinyu and Luo, Jinwen and Tao, Ruiwen and Duan, Lisheng and Liang, Haijin and Ma, Jin and Pu, Junfu and Zhang, Yongqi},\n  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},\n  pages={7640--7666},\n  year={2026},\n  organization={Association for Computational Linguistics},\n  doi={10.18653/2026.emnlp-main.332}\n}",
    "checked": true,
    "task": "image",
    "domains": [],
@@ -1569,18 +1574,22 @@
    ],
    "abstract": "Due to their strong generalizable multimodal processing and reasoning capabilities, Multimodal Large Language Models (MLLMs) have demonstrated significant potential as universal image retrievers, effectively addressing diverse real-world image retrieval tasks. Nevertheless, pioneering studies, while promising, overlook the potential of fine-grained context modeling and disentangled fine-tuning objectives in enhancing MLLMs' retrieval performance, particularly for complex tasks such as long-text-to-image retrieval, visual dialog retrieval, and composed image retrieval (CIR). Therefore, in this work, we propose an automated fine-grained multimodal quintuple dataset construction pipeline and a novel two-stage fine-grained multimodal fine-tuning strategy. The dataset generation pipeline produces a comprehensive CIR dataset with fine-grained image captions and modification text, facilitating fine-grained context modeling. Beyond the previously entangled fine-tuning paradigm, our approach separates the fine-tuning process into two distinct stages: (1) fine-grained context reasoning-oriented fine-tuning and (2) fine-grained retrieval-oriented fine-tuning. These stages aim to sequentially enhance the model's context understanding and query-target alignment capabilities, thereby improving retrieval performance. Extensive experiments across five datasets encompassing diverse and complex image retrieval tasks demonstrate the remarkable superiority of our method over existing approaches in zero-shot retrieval settings, even with a more lightweight MLLM backbone compared to those methods.",
    "date": "2026-07-30",
-   "year": 2026,
+   "year": 2025,
    "added": "2026-12-30",
-   "venue": "arXiv 2026",
-   "venue_name": "",
-   "rank": {},
-   "published": false,
+   "venue": "SIGIR 2025",
+   "venue_name": "Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "rank": {
+    "ccf": "A",
+    "icore": "A*"
+   },
+   "published": true,
    "links": {
     "arxiv": "https://arxiv.org/abs/2607.27959",
     "pdf": "https://arxiv.org/pdf/2607.27959",
+    "doi": "https://doi.org/10.1145/3726302.3729979",
     "scholar": "https://scholar.google.com/scholar?q=%22FiRE%3A+Enhancing+MLLMs+with+Fine-Grained+Context+Learning+for+Complex+Image+Retrieval%22"
    },
-   "bibtex": "@article{hou2026fire,\n  title={FiRE: Enhancing MLLMs with Fine-Grained Context Learning for Complex Image Retrieval},\n  author={Hou, Bohan and Lin, Haoqiang and Song, Xuemeng and Wen, Haokun and Liu, Meng and Hu, Yupeng and Zhao, Xiangyu},\n  journal={arXiv preprint arXiv:2607.27959},\n  year={2026}\n}",
+   "bibtex": "@inproceedings{hou2025fire,\n  title={FiRE: Enhancing MLLMs with Fine-Grained Context Learning for Complex Image Retrieval},\n  author={Hou, Bohan and Lin, Haoqiang and Song, Xuemeng and Wen, Haokun and Liu, Meng and Hu, Yupeng and Zhao, Xiangyu},\n  booktitle={Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval},\n  pages={803--812},\n  year={2025},\n  organization={ACM},\n  doi={10.1145/3726302.3729979}\n}",
    "checked": true,
    "task": "image",
    "domains": [],
@@ -2869,7 +2878,7 @@
    "abstract": "",
    "date": "2026-04-23",
    "year": 2026,
-   "added": "2026-12-30",
+   "added": "2026-12-31",
    "venue": "ICLR 2026",
    "venue_name": "International Conference on Learning Representations",
    "rank": {
@@ -7296,7 +7305,7 @@
    "abstract": "",
    "date": "2025-04-24",
    "year": 2025,
-   "added": "2026-12-30",
+   "added": "2026-12-31",
    "venue": "ICLR 2025",
    "venue_name": "International Conference on Learning Representations",
    "rank": {
@@ -7330,7 +7339,7 @@
    "abstract": "",
    "date": "2025-04-24",
    "year": 2025,
-   "added": "2026-12-30",
+   "added": "2026-12-31",
    "venue": "ICLR 2025",
    "venue_name": "International Conference on Learning Representations",
    "rank": {
@@ -8160,7 +8169,7 @@
    "abstract": "",
    "date": "2025-01-19",
    "year": 2025,
-   "added": "2026-12-30",
+   "added": "2026-12-31",
    "venue": "COLING 2025",
    "venue_name": "Proceedings of the 31st International Conference on Computational Linguistics",
    "rank": {

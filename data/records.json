@@ -10800,6 +10800,7 @@
   "date": "2026-05-23",
   "first_seen": "2026-12-30",
   "id": "2605.24442",
+  "looked_up": "2026-12-31",
   "title": "Benchmarking Composed Image Retrieval for Applied Earth Observation"
  },
  "2605.24634": {
@@ -10815,6 +10816,7 @@
   "date": "2026-05-23",
   "first_seen": "2026-12-30",
   "id": "2605.24634",
+  "looked_up": "2026-12-31",
   "title": "Resolving Ambiguity in Composed Image Retrieval via Calibrated Interaction"
  },
  "2605.26734": {
@@ -10833,6 +10835,7 @@
   "date": "2026-05-26",
   "first_seen": "2026-12-30",
   "id": "2605.26734",
+  "looked_up": "2026-12-31",
   "title": "CIRCLED: A Multi-turn CIR Dataset with Consistent Dialogues across Domains"
  },
  "2606.00910": {
@@ -10845,6 +10848,7 @@
   "date": "2026-05-30",
   "first_seen": "2026-12-30",
   "id": "2606.00910",
+  "looked_up": "2026-12-31",
   "title": "Reason, Retrieve, Re-rank: A Zero-Shot Reasoning-Aware Framework for Composed Video Retrieval"
  },
  "2606.01097": {
@@ -10867,6 +10871,7 @@
   "date": "2026-05-31",
   "first_seen": "2026-12-30",
   "id": "2606.01097",
+  "looked_up": "2026-12-31",
   "title": "Dual-Route Top-K Retrieval with 1v1 VLM Reranking for the CoVR-R"
  },
  "2606.01113": {
@@ -10884,6 +10889,7 @@
   "date": "2026-05-31",
   "first_seen": "2026-12-30",
   "id": "2606.01113",
+  "looked_up": "2026-12-31",
   "title": "R^3: Composed Video Retrieval via Reasoning-Guided Recalling and Re-ranking"
  },
  "2606.02321": {
@@ -10901,6 +10907,7 @@
   "date": "2026-06-01",
   "first_seen": "2026-12-30",
   "id": "2606.02321",
+  "looked_up": "2026-12-31",
   "title": "Training-Free Composed Video Retrieval via Visual Representation-Guided Video-LLM Reasoning"
  },
  "2606.02450": {
@@ -10915,6 +10922,7 @@
   "date": "2026-06-01",
   "first_seen": "2026-12-30",
   "id": "2606.02450",
+  "looked_up": "2026-12-31",
   "title": "Reason-Then-Retrieve for CoVR-R with Structured Edit Prompts and Dense-Sparse Fusion"
  },
  "2606.04604": {
@@ -10948,6 +10956,7 @@
   "date": "2026-06-05",
   "first_seen": "2026-12-30",
   "id": "2606.07032",
+  "looked_up": "2026-12-31",
   "title": "Never Seen Before: Benchmarking Genuine Zero-Shot Composed Image Retrieval with Consistent Video-Sourced Datasets"
  },
  "2606.08144": {
@@ -11016,6 +11025,7 @@
   "date": "2026-06-17",
   "first_seen": "2026-12-30",
   "id": "2606.18992",
+  "looked_up": "2026-12-31",
   "title": "Show, Don't Ask: Generative Visual Disambiguation for Composed Image Retrieval with Turn-Valid Coverage"
  },
  "2606.19684": {
@@ -11032,6 +11042,7 @@
   "date": "2026-06-18",
   "first_seen": "2026-12-30",
   "id": "2606.19684",
+  "looked_up": "2026-12-31",
   "title": "Exploring Multi-Modal Large Language Models and Two-Stage Fine-Tuning for Fashion Image Retrieval"
  },
  "2606.31222": {
@@ -11112,6 +11123,7 @@
   "date": "2026-07-14",
   "first_seen": "2026-12-30",
   "id": "2607.12621",
+  "looked_up": "2026-12-31",
   "title": "Towards Vision-Free CIR: Attribute-Augmented Scoring and LLM-Based Reranking for Zero-Shot Composed Image Retrieval"
  },
  "2607.19115": {
@@ -11130,6 +11142,7 @@
   "date": "2026-07-21",
   "first_seen": "2026-12-30",
   "id": "2607.19115",
+  "looked_up": "2026-12-31",
   "title": "CR-Refiner: An Object-Centric Optimal Transport Reranker for Edit-Conditioned 3D Scene Retrieval"
  },
  "2607.27959": {
@@ -11146,9 +11159,22 @@
   ],
   "category": "cs.CV",
   "date": "2026-07-30",
+  "doi": "10.1145/3726302.3729979",
   "first_seen": "2026-12-30",
   "id": "2607.27959",
   "journal_ref": "Proceedings of the ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2025)",
+  "looked_up": "2026-12-31",
+  "pub": {
+   "doi": "10.1145/3726302.3729979",
+   "kind": "proceedings",
+   "name": "Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "number": "",
+   "pages": "803-812",
+   "publisher": "ACM",
+   "short": "SIGIR",
+   "volume": "",
+   "year": 2025
+  },
   "title": "FiRE: Enhancing MLLMs with Fine-Grained Context Learning for Complex Image Retrieval"
  },
  "2608.05149": {
@@ -11185,6 +11211,7 @@
   "date": "2026-08-06",
   "first_seen": "2026-12-30",
   "id": "2608.06142",
+  "looked_up": "2026-12-31",
   "title": "Learning visual representations for compositional analysis of artworks and photographs"
  },
  "2608.18694": {
@@ -11220,8 +11247,21 @@
   ],
   "category": "cs.CV",
   "date": "2026-08-21",
+  "doi": "10.18653/2026.emnlp-main.332",
   "first_seen": "2026-12-30",
   "id": "2608.20886",
+  "looked_up": "2026-12-31",
+  "pub": {
+   "doi": "10.18653/2026.emnlp-main.332",
+   "kind": "proceedings",
+   "name": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+   "number": "",
+   "pages": "7640-7666",
+   "publisher": "Association for Computational Linguistics",
+   "short": "EMNLP",
+   "volume": "",
+   "year": 2026
+  },
   "title": "EviRank: Structured Relevance Evidence for Multimodal Image Re-ranking"
  },
  "2608.22500": {
@@ -11253,6 +11293,7 @@
   "first_seen": "2026-12-30",
   "id": "2608.23102",
   "journal_ref": "Transactions on Machine Learning Research, 2026",
+  "looked_up": "2026-12-31",
   "title": "Training-Free Pseudo-Fusion for Composed Image Retrieval with Diffusion Models and Multimodal Large Language Models"
  },
  "2608.25305": {
@@ -11273,6 +11314,7 @@
   "date": "2026-08-26",
   "first_seen": "2026-12-30",
   "id": "2608.25305",
+  "looked_up": "2026-12-31",
   "title": "MulVec: Fine-Grained Role-Aware Matching for Training-Free Zero-Shot Composed Image Retrieval"
  },
  "2608.25780": {
@@ -11289,8 +11331,21 @@
   ],
   "category": "cs.IR",
   "date": "2026-08-26",
+  "doi": "10.18653/2026.findings-emnlp.1247",
   "first_seen": "2026-12-30",
   "id": "2608.25780",
+  "looked_up": "2026-12-31",
+  "pub": {
+   "doi": "10.18653/2026.findings-emnlp.1247",
+   "kind": "proceedings",
+   "name": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+   "number": "",
+   "pages": "26388-26401",
+   "publisher": "Association for Computational Linguistics",
+   "short": "EMNLP Findings",
+   "volume": "",
+   "year": 2026
+  },
   "title": "PUMA: Post-Hoc Sparsification of Universal Multimodal Embeddings for Efficient Retrieval"
  },
  "2608.26632": {
@@ -11308,6 +11363,7 @@
   "date": "2026-08-27",
   "first_seen": "2026-12-30",
   "id": "2608.26632",
+  "looked_up": "2026-12-31",
   "title": "Who Remains, What Changes: Identity Anchored Composed Gait Retrieval"
  },
  "2609.01456": {
@@ -11322,6 +11378,7 @@
   "date": "2026-09-01",
   "first_seen": "2026-12-30",
   "id": "2609.01456",
+  "looked_up": "2026-12-31",
   "title": "AutoConcept: Training-Free Concept-Guided Reranking for Metadata-Available Composed Image Retrieval"
  },
  "2609.10008": {
@@ -11338,6 +11395,7 @@
   "date": "2026-09-09",
   "first_seen": "2026-12-30",
   "id": "2609.10008",
+  "looked_up": "2026-12-31",
   "title": "Beyond Similarity: Foundation Models as an Efficient Backbone for Training-Free Composed Video Retrieval"
  },
  "2609.16591": {
@@ -11360,6 +11418,7 @@
   "date": "2026-09-15",
   "first_seen": "2026-12-30",
   "id": "2609.16591",
+  "looked_up": "2026-12-31",
   "title": "FLAT: Resampling Image and Text into 1D Flexible-Length Aligned Transmodal Tokens for Retrieval and Generation"
  },
  "2609.24152": {
@@ -11380,6 +11439,7 @@
   "date": "2026-09-21",
   "first_seen": "2026-12-30",
   "id": "2609.24152",
+  "looked_up": "2026-12-31",
   "title": "Graded-Relevance Composed Multimodal Retrieval for E-commerce Visual Search at Scale"
  },
  "2609.31202": {
@@ -11392,6 +11452,7 @@
   "date": "2026-09-25",
   "first_seen": "2026-12-30",
   "id": "2609.31202",
+  "looked_up": "2026-12-31",
   "title": "Preserve-and-Compose Training for Composed Image Retrieval"
  },
  "2609.36946": {
@@ -11413,6 +11474,7 @@
   "date": "2026-09-29",
   "first_seen": "2026-12-30",
   "id": "2609.36946",
+  "looked_up": "2026-12-31",
   "title": "Optimizing VLP-aligned Multimodal Intent Representation with Correct Visual Instantiation for Zero-Shot Composed Image Retrieval"
  },
  "2610.05993": {
@@ -11427,6 +11489,7 @@
   "date": "2026-10-05",
   "first_seen": "2026-12-30",
   "id": "2610.05993",
+  "looked_up": "2026-12-31",
   "title": "From Transformation to Target State: Rethinking Query Representation for Zero-Shot Composed Image Retrieval"
  },
  "2610.26078": {
@@ -11442,6 +11505,7 @@
   "date": "2026-10-19",
   "first_seen": "2026-12-30",
   "id": "2610.26078",
+  "looked_up": "2026-12-31",
   "title": "DCR-TSF: Dual-Level Compositional Reasoning with Triadic Spherical Fusion for Training-Free Zero-Shot Composed Image Retrieval"
  },
  "2610.26661": {
@@ -11457,6 +11521,7 @@
   "date": "2026-10-19",
   "first_seen": "2026-12-30",
   "id": "2610.26661",
+  "looked_up": "2026-12-31",
   "title": "CaptionFuse: Training-Free Composed Product Retrieval Via VLM Intent Captioning and Weighted Embedding Fusion"
  },
  "2610.27538": {
@@ -11489,6 +11554,7 @@
   "date": "2026-11-03",
   "first_seen": "2026-12-30",
   "id": "2611.05193",
+  "looked_up": "2026-12-31",
   "title": "Factorized MLLM Embeddings for Composed Image Retrieval"
  },
  "2611.32310": {
@@ -11507,6 +11573,7 @@
   "date": "2026-11-24",
   "first_seen": "2026-12-30",
   "id": "2611.32310",
+  "looked_up": "2026-12-31",
   "title": "CREDIT: Compositional Reliability Learning for Noisy Composed Image Retrieval"
  },
  "2611.36000": {
@@ -11524,6 +11591,7 @@
   "date": "2026-11-26",
   "first_seen": "2026-12-30",
   "id": "2611.36000",
+  "looked_up": "2026-12-31",
   "title": "Identity-Conditioned Video Retrieval from Reference Photos and Descriptions"
  },
  "2612.03217": {
@@ -11538,6 +11606,7 @@
   "date": "2026-12-02",
   "first_seen": "2026-12-30",
   "id": "2612.03217",
+  "looked_up": "2026-12-31",
   "title": "Beyond Single Sentences: Composed Image Retrieval with Long-Form Modification Texts"
  },
  "2612.03302": {
@@ -11553,6 +11622,7 @@
   "date": "2026-12-02",
   "first_seen": "2026-12-30",
   "id": "2612.03302",
+  "looked_up": "2026-12-31",
   "title": "CtrlCIR: Condition-Controlled Composed Image Retrieval"
  },
  "2612.03666": {
@@ -11572,6 +11642,7 @@
   "date": "2026-12-02",
   "first_seen": "2026-12-30",
   "id": "2612.03666",
+  "looked_up": "2026-12-31",
   "title": "Asymmetric Query and Static Gallery Calibration for Frozen Composed Image Retrieval"
  },
  "2612.08640": {
@@ -11589,6 +11660,7 @@
   "date": "2026-12-05",
   "first_seen": "2026-12-30",
   "id": "2612.08640",
+  "looked_up": "2026-12-31",
   "title": "Unbind, Edit, Then Rebind: On Adaptive Editing for Composed Image Retrieval"
  },
  "2612.11049": {
@@ -11602,6 +11674,7 @@
   "date": "2026-12-07",
   "first_seen": "2026-12-30",
   "id": "2612.11049",
+  "looked_up": "2026-12-31",
   "title": "Refining Noisy Textual Modifiers for Cultural Heritage Composed Image Retrieval with Multimodal Large Language Models"
  },
  "2612.22649": {
@@ -11621,6 +11694,7 @@
   "date": "2026-12-14",
   "first_seen": "2026-12-30",
   "id": "2612.22649",
+  "looked_up": "2026-12-31",
   "title": "ALiCE: Asymmetric Encoders for Composed Image Retrieval in Locked Spaces"
  },
  "2612.24609": {
@@ -11654,6 +11728,7 @@
   "date": "2026-12-21",
   "first_seen": "2026-12-30",
   "id": "2612.34560",
+  "looked_up": "2026-12-31",
   "title": "FGSC-RSCIR: Fine-Grained Semantic Composition for Remote Sensing Composed Image Retrieval"
  },
  "2612.38192": {
@@ -11677,6 +11752,7 @@
   "date": "2026-12-23",
   "first_seen": "2026-12-30",
   "id": "2612.38192",
+  "looked_up": "2026-12-31",
   "title": "SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval"
  },
  "2612.38339": {
