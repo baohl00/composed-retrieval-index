@@ -11771,6 +11771,7 @@
   "date": "2026-12-23",
   "first_seen": "2026-12-30",
   "id": "2612.38339",
+  "looked_up": "2027-01-01",
   "title": "Composed Document Image Retrieval via Edit-Localized Patch Prediction"
  },
  "2612.41543": {
@@ -11785,6 +11786,7 @@
   "date": "2026-12-24",
   "first_seen": "2026-12-30",
   "id": "2612.41543",
+  "looked_up": "2027-01-01",
   "title": "AGE: Aggregating Generations as Evidence for Composed Image Retrieval"
  }
 }
