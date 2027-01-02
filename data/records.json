@@ -3425,6 +3425,31 @@
   },
   "title": "Prompt-Based Composed Fashion Image Retrieval via Gated Detail-Enhanced Dual Cross-Attention Difference Modeling"
  },
+ "10.1109/itc-cscc202669998.2026.11861233": {
+  "authors": [
+   "Riku Yoshida",
+   "Ryota Goka",
+   "Keisuke Maeda",
+   "Takahiro Ogawa",
+   "Miki Haseyama"
+  ],
+  "date": "2026-07-01",
+  "doi": "10.1109/itc-cscc202669998.2026.11861233",
+  "first_seen": "2027-01-02",
+  "id": "10.1109/itc-cscc202669998.2026.11861233",
+  "pub": {
+   "doi": "10.1109/itc-cscc202669998.2026.11861233",
+   "kind": "proceedings",
+   "name": "2026 41st International Technical Conference on Circuits/Systems, Computers, and Communications (ITC-CSCC)",
+   "number": "",
+   "pages": "1-4",
+   "publisher": "IEEE",
+   "short": "ITC-CSCC",
+   "volume": "",
+   "year": 2026
+  },
+  "title": "Multimodal LLM-Based Noise Filtering in Composed Video Retrieval Dataset"
+ },
  "10.1109/nics54270.2021.9701539": {
   "authors": [
    "Truc Luong-Phuong Huynh",

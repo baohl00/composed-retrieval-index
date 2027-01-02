@@ -1,21 +1,21 @@
 {
  "sources": {
   "Crossref": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "ok": true
   },
   "Crossref (publication check)": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "ok": true
   },
   "Hand-picked papers": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "ok": true
   },
   "arXiv": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "ok": true
   }
  },
- "updated": "2027-01-01T09:53Z"
+ "updated": "2027-01-02T09:16Z"
 }

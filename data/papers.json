@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:53Z",
+ "updated": "2027-01-02T09:16Z",
  "training": {
   "supervised": {
    "name": "Supervised",
@@ -1778,6 +1778,35 @@
    "method": "inversion"
   },
   {
+   "id": "10.1109/itc-cscc202669998.2026.11861233",
+   "title": "Multimodal LLM-Based Noise Filtering in Composed Video Retrieval Dataset",
+   "authors": [
+    "Riku Yoshida",
+    "Ryota Goka",
+    "Keisuke Maeda",
+    "Takahiro Ogawa",
+    "Miki Haseyama"
+   ],
+   "abstract": "",
+   "date": "2026-07-01",
+   "year": 2026,
+   "added": "2027-01-02",
+   "venue": "ITC-CSCC 2026",
+   "venue_name": "41st International Technical Conference on Circuits/Systems, Computers, and Communications",
+   "rank": {},
+   "published": true,
+   "links": {
+    "doi": "https://doi.org/10.1109/itc-cscc202669998.2026.11861233",
+    "scholar": "https://scholar.google.com/scholar?q=%22Multimodal+LLM-Based+Noise+Filtering+in+Composed+Video+Retrieval+Dataset%22"
+   },
+   "bibtex": "@inproceedings{yoshida2026multimodal,\n  title={Multimodal LLM-Based Noise Filtering in Composed Video Retrieval Dataset},\n  author={Yoshida, Riku and Goka, Ryota and Maeda, Keisuke and Ogawa, Takahiro and Haseyama, Miki},\n  booktitle={2026 41st International Technical Conference on Circuits/Systems, Computers, and Communications (ITC-CSCC)},\n  pages={1--4},\n  year={2026},\n  organization={IEEE},\n  doi={10.1109/itc-cscc202669998.2026.11861233}\n}",
+   "checked": false,
+   "task": "video",
+   "domains": [],
+   "training": "resource",
+   "method": "benchmark"
+  },
+  {
    "id": "10.1109/icme66108.2026.11791487",
    "title": "RCR: Robust Confident Refine Framework for Composed Image Retrieval",
    "authors": [
@@ -2878,7 +2907,7 @@
    "abstract": "",
    "date": "2026-04-23",
    "year": 2026,
-   "added": "2027-01-01",
+   "added": "2027-01-02",
    "venue": "ICLR 2026",
    "venue_name": "International Conference on Learning Representations",
    "rank": {
@@ -7305,7 +7334,7 @@
    "abstract": "",
    "date": "2025-04-24",
    "year": 2025,
-   "added": "2027-01-01",
+   "added": "2027-01-02",
    "venue": "ICLR 2025",
    "venue_name": "International Conference on Learning Representations",
    "rank": {
@@ -7339,7 +7368,7 @@
    "abstract": "",
    "date": "2025-04-24",
    "year": 2025,
-   "added": "2027-01-01",
+   "added": "2027-01-02",
    "venue": "ICLR 2025",
    "venue_name": "International Conference on Learning Representations",
    "rank": {
@@ -8169,7 +8198,7 @@
    "abstract": "",
    "date": "2025-01-19",
    "year": 2025,
-   "added": "2027-01-01",
+   "added": "2027-01-02",
    "venue": "COLING 2025",
    "venue_name": "Proceedings of the 31st International Conference on Computational Linguistics",
    "rank": {
